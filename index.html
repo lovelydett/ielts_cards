@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Lexical Resource Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>IELTS Speaking Lexical Resource Practice</h1>
+        <!--
+            This short description explains the purpose of the site. It reminds
+            learners that the exercises are designed to strengthen vocabulary
+            flexibility and sentence construction for higher bands on the IELTS
+            Speaking test.
+        -->
+        <p>Strengthen your vocabulary and sentence structures to achieve Band&nbsp;7–8 in the IELTS&nbsp;Speaking test.</p>
+    </header>
+    <!--
+        The main element acts as a placeholder for our dynamic question card.
+        JavaScript will populate this container with different types of
+        interactive questions loaded from the JSON files.
+    -->
+    <main id="app"></main>
+    <footer>
+        <!-- Navigation controls are outside of the card so they persist
+             regardless of the question type. Disabled states are handled
+             in script.js. -->
+        <button id="prevBtn">Previous</button>
+        <span id="progress">Question 0 of 0</span>
+        <button id="nextBtn">Next</button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

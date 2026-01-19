@@ -1,0 +1,602 @@
+[
+  {
+    "id": "CF001",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Having a ___ diet is essential for maintaining good health.",
+    "answers": [
+      "balanced"
+    ],
+    "explanation": "balanced diet refers to eating the right proportions of different foods."
+  },
+  {
+    "id": "CF002",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "A ___ lifestyle can lead to health problems like obesity.",
+    "answers": [
+      "sedentary"
+    ],
+    "explanation": "sedentary lifestyle refers to a way of living with little or no physical activity."
+  },
+  {
+    "id": "CF003",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Smoking increases the risk of developing a ___ disease such as heart disease.",
+    "answers": [
+      "chronic"
+    ],
+    "explanation": "chronic disease refers to an illness that lasts a long time."
+  },
+  {
+    "id": "CF004",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Regular exercise and enough sleep are important for your ___ wellbeing.",
+    "answers": [
+      "physical"
+    ],
+    "explanation": "physical wellbeing refers to good health in your body."
+  },
+  {
+    "id": "CF005",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Practising mindfulness can greatly improve your ___ wellbeing.",
+    "answers": [
+      "mental"
+    ],
+    "explanation": "mental wellbeing refers to good health in your mind."
+  },
+  {
+    "id": "CF006",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Eating too much ___ food can have negative effects on your health.",
+    "answers": [
+      "processed"
+    ],
+    "explanation": "processed food refers to food that has been altered with chemicals or machines."
+  },
+  {
+    "id": "CF007",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Taking a master's degree can improve your ___ prospects.",
+    "answers": [
+      "career"
+    ],
+    "explanation": "career prospects refers to chances for success in your career."
+  },
+  {
+    "id": "CF008",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Many employees value ___ security over a higher salary.",
+    "answers": [
+      "job"
+    ],
+    "explanation": "job security refers to the likelihood of keeping your job."
+  },
+  {
+    "id": "CF009",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Working in a ___ job typically involves office or professional duties.",
+    "answers": [
+      "white-collar"
+    ],
+    "explanation": "white-collar job refers to professional or office work."
+  },
+  {
+    "id": "CF010",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "He found a ___ job that involves manual labour in a factory.",
+    "answers": [
+      "blue-collar"
+    ],
+    "explanation": "blue-collar job refers to manual or physical work."
+  },
+  {
+    "id": "CF011",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The ___ pay gap remains a major issue in many industries.",
+    "answers": [
+      "gender"
+    ],
+    "explanation": "gender pay gap refers to difference in pay between men and women."
+  },
+  {
+    "id": "CF012",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "After years of working, she decided to take a ___ break to travel.",
+    "answers": [
+      "career"
+    ],
+    "explanation": "career break refers to a pause in working life."
+  },
+  {
+    "id": "CF013",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Many industries are adopting ___ intelligence to automate tasks.",
+    "answers": [
+      "artificial"
+    ],
+    "explanation": "artificial intelligence refers to computer systems that perform tasks normally requiring human intelligence."
+  },
+  {
+    "id": "CF014",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Search engines use ___ learning to improve search results.",
+    "answers": [
+      "machine"
+    ],
+    "explanation": "machine learning refers to AI systems that improve through experience."
+  },
+  {
+    "id": "CF015",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The ___ divide refers to unequal access to technology.",
+    "answers": [
+      "digital"
+    ],
+    "explanation": "digital divide refers to the gap between people who can access technology and those who cannot."
+  },
+  {
+    "id": "CF016",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "___ reality technology allows users to experience immersive environments.",
+    "answers": [
+      "virtual"
+    ],
+    "explanation": "virtual reality refers to computer-generated simulations of real environments."
+  },
+  {
+    "id": "CF017",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "With ___ connectivity, you can access the internet without cables.",
+    "answers": [
+      "wireless"
+    ],
+    "explanation": "wireless connectivity refers to internet connection without cables."
+  },
+  {
+    "id": "CF018",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The hospital invested in ___ technology to improve patient care.",
+    "answers": [
+      "cutting-edge"
+    ],
+    "explanation": "cutting-edge technology refers to the most advanced innovations."
+  },
+  {
+    "id": "CF019",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Studying abroad offers complete ___ immersion in a new culture.",
+    "answers": [
+      "cultural"
+    ],
+    "explanation": "cultural immersion refers to deep involvement in a new culture."
+  },
+  {
+    "id": "CF020",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The Eiffel Tower is a famous ___ attraction in Paris.",
+    "answers": [
+      "tourist"
+    ],
+    "explanation": "tourist attraction refers to place that draws visitors."
+  },
+  {
+    "id": "CF021",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Before leaving, she prepared a detailed ___ itinerary.",
+    "answers": [
+      "travel"
+    ],
+    "explanation": "travel itinerary refers to a plan for a journey."
+  },
+  {
+    "id": "CF022",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Eco-friendly hotels promote ___ tourism and protect local environments.",
+    "answers": [
+      "sustainable"
+    ],
+    "explanation": "sustainable tourism refers to travel that protects the environment and benefits locals."
+  },
+  {
+    "id": "CF023",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Using ___ transport reduces traffic congestion.",
+    "answers": [
+      "public"
+    ],
+    "explanation": "public transport refers to buses, trains and other shared transportation."
+  },
+  {
+    "id": "CF024",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The hikers enjoyed the ___ landscape at the national park.",
+    "answers": [
+      "scenic"
+    ],
+    "explanation": "scenic landscape refers to beautiful natural scenery."
+  },
+  {
+    "id": "CF025",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Solar power is a form of ___ energy.",
+    "answers": [
+      "renewable"
+    ],
+    "explanation": "renewable energy refers to energy from sources that are naturally replenished."
+  },
+  {
+    "id": "CF026",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Cycling to work can reduce your ___ footprint.",
+    "answers": [
+      "carbon"
+    ],
+    "explanation": "carbon footprint refers to amount of carbon dioxide emissions caused by an individual or organisation."
+  },
+  {
+    "id": "CF027",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Schools teach students about ___ awareness and conservation.",
+    "answers": [
+      "environmental"
+    ],
+    "explanation": "environmental awareness refers to knowledge and concern about the environment."
+  },
+  {
+    "id": "CF028",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "National parks play a key role in ___ conservation.",
+    "answers": [
+      "wildlife"
+    ],
+    "explanation": "wildlife conservation refers to protecting animals and their habitats."
+  },
+  {
+    "id": "CF029",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Many scientists warn that ___ change is accelerating.",
+    "answers": [
+      "climate"
+    ],
+    "explanation": "climate change refers to long-term shifts in temperatures and weather patterns."
+  },
+  {
+    "id": "CF030",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Local ___ programs encourage people to reuse materials.",
+    "answers": [
+      "recycling"
+    ],
+    "explanation": "recycling programs refers to schemes to collect and process waste for reuse."
+  },
+  {
+    "id": "CF031",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Museums help preserve a nation's ___ heritage.",
+    "answers": [
+      "cultural"
+    ],
+    "explanation": "cultural heritage refers to traditions, values and artefacts from the past."
+  },
+  {
+    "id": "CF032",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The village holds a ___ festival every spring.",
+    "answers": [
+      "traditional"
+    ],
+    "explanation": "traditional festival refers to a celebration rooted in historical customs."
+  },
+  {
+    "id": "CF033",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "She enjoys listening to ___ music from different regions.",
+    "answers": [
+      "folk"
+    ],
+    "explanation": "folk music refers to traditional music of a particular group."
+  },
+  {
+    "id": "CF034",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The city is famous for its ___ architecture.",
+    "answers": [
+      "ancient"
+    ],
+    "explanation": "ancient architecture refers to old buildings and design styles."
+  },
+  {
+    "id": "CF035",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Language plays an important role in preserving cultural ___.",
+    "answers": [
+      "identity"
+    ],
+    "explanation": "cultural identity refers to sense of belonging to a particular culture."
+  },
+  {
+    "id": "CF036",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The ___ effects can be seen in the blending of cultures.",
+    "answers": [
+      "globalisation"
+    ],
+    "explanation": "globalisation effects refers to changes caused by worldwide integration."
+  },
+  {
+    "id": "CF037",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Many organisations promote ___ equality in the workplace.",
+    "answers": [
+      "gender"
+    ],
+    "explanation": "gender equality refers to equal rights and opportunities for all genders."
+  },
+  {
+    "id": "CF038",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Increasing income ___ leads to social unrest.",
+    "answers": [
+      "disparity"
+    ],
+    "explanation": "income disparity refers to gap between rich and poor."
+  },
+  {
+    "id": "CF039",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Due to ___ ageing, the healthcare system faces new challenges.",
+    "answers": [
+      "population"
+    ],
+    "explanation": "population ageing refers to increase in the average age of society."
+  },
+  {
+    "id": "CF040",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Education is key to achieving ___ mobility.",
+    "answers": [
+      "social"
+    ],
+    "explanation": "social mobility refers to ability to move between social classes."
+  },
+  {
+    "id": "CF041",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Many families live below the ___ line.",
+    "answers": [
+      "poverty"
+    ],
+    "explanation": "poverty line refers to minimum income needed to cover basic needs."
+  },
+  {
+    "id": "CF042",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "The country's ___ rate rose last year.",
+    "answers": [
+      "unemployment"
+    ],
+    "explanation": "unemployment rate refers to percentage of people without jobs."
+  },
+  {
+    "id": "CF043",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "She believes in ___ learning and takes courses regularly.",
+    "answers": [
+      "lifelong"
+    ],
+    "explanation": "lifelong learning refers to continuing to learn throughout life."
+  },
+  {
+    "id": "CF044",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Seeking feedback is important for your ___ growth.",
+    "answers": [
+      "professional"
+    ],
+    "explanation": "professional growth refers to advancement in one's career."
+  },
+  {
+    "id": "CF045",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Saving money contributes to long-term ___ stability.",
+    "answers": [
+      "financial"
+    ],
+    "explanation": "financial stability refers to having enough money to live without worry."
+  },
+  {
+    "id": "CF046",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Networking can help with career ___.",
+    "answers": [
+      "advancement"
+    ],
+    "explanation": "career advancement refers to progress to more responsible or better paid positions."
+  },
+  {
+    "id": "CF047",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Reading books on leadership supports personal ___.",
+    "answers": [
+      "development"
+    ],
+    "explanation": "personal development refers to improving yourself and your abilities."
+  },
+  {
+    "id": "CF048",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Employees should invest in a ___ plan early.",
+    "answers": [
+      "retirement"
+    ],
+    "explanation": "retirement plan refers to arrangements for life after stopping work."
+  },
+  {
+    "id": "CF049",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "She comes from a very ___ family.",
+    "answers": [
+      "close-knit"
+    ],
+    "explanation": "close-knit family refers to family whose members have strong relationships."
+  },
+  {
+    "id": "CF050",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "During holidays, our ___ family gathers for dinner.",
+    "answers": [
+      "extended"
+    ],
+    "explanation": "extended family refers to relatives outside the immediate family."
+  },
+  {
+    "id": "CF051",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "A ___ family typically includes parents and their children.",
+    "answers": [
+      "nuclear"
+    ],
+    "explanation": "nuclear family refers to parents and their children only."
+  },
+  {
+    "id": "CF052",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Your ___ background influences your perspective.",
+    "answers": [
+      "personal"
+    ],
+    "explanation": "personal background refers to your life history and experiences."
+  },
+  {
+    "id": "CF053",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "He speaks with ___ pride about his city.",
+    "answers": [
+      "hometown"
+    ],
+    "explanation": "hometown pride refers to pride in the place where you grew up."
+  },
+  {
+    "id": "CF054",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Meditation is part of my ___ routine.",
+    "answers": [
+      "daily"
+    ],
+    "explanation": "daily routine refers to regular activities you do every day."
+  },
+  {
+    "id": "CF055",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Swimming is my favourite ___ activity.",
+    "answers": [
+      "leisure"
+    ],
+    "explanation": "leisure activity refers to activity you do for fun."
+  },
+  {
+    "id": "CF056",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Learning a ___ instrument takes practice.",
+    "answers": [
+      "musical"
+    ],
+    "explanation": "musical instrument refers to device used to produce music."
+  },
+  {
+    "id": "CF057",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Rock climbing is an exciting ___ adventure.",
+    "answers": [
+      "outdoor"
+    ],
+    "explanation": "outdoor adventure refers to exciting activity done outside."
+  },
+  {
+    "id": "CF058",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "Painting is an ___ pursuit that relaxes me.",
+    "answers": [
+      "artistic"
+    ],
+    "explanation": "artistic pursuit refers to creative activity like painting or music."
+  },
+  {
+    "id": "CF059",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "She created a new ___ routine to stay healthy.",
+    "answers": [
+      "fitness"
+    ],
+    "explanation": "fitness routine refers to regular exercise plan."
+  },
+  {
+    "id": "CF060",
+    "type": "collocation_fill",
+    "topic": null,
+    "sentence": "His ___ passion led him to become a chef.",
+    "answers": [
+      "cooking"
+    ],
+    "explanation": "cooking passion refers to strong interest in preparing food."
+  }
+]

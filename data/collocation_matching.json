@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "CM001",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "self-care",
+      "balanced",
+      "aerobic",
+      "mental"
+    ],
+    "right": [
+      "wellbeing",
+      "routine",
+      "diet",
+      "exercise"
+    ],
+    "pairs": {
+      "self-care": "routine",
+      "balanced": "diet",
+      "aerobic": "exercise",
+      "mental": "wellbeing"
+    },
+    "explanation": "'self-care routine' means activities to look after yourself. 'balanced diet' means eating the right proportions of different foods. 'aerobic exercise' means exercise that increases your heart and breathing rate. 'mental wellbeing' means good health in your mind."
+  },
+  {
+    "id": "CM002",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "gender",
+      "job",
+      "leadership",
+      "white-collar"
+    ],
+    "right": [
+      "security",
+      "pay gap",
+      "qualities",
+      "job"
+    ],
+    "pairs": {
+      "gender": "pay gap",
+      "job": "security",
+      "leadership": "qualities",
+      "white-collar": "job"
+    },
+    "explanation": "'gender pay gap' means difference in pay between men and women. 'job security' means the likelihood of keeping your job. 'leadership qualities' means skills or traits that make someone a good leader. 'white-collar job' means professional or office work."
+  },
+  {
+    "id": "CM003",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "digital",
+      "machine",
+      "user-friendly",
+      "digital"
+    ],
+    "right": [
+      "transformation",
+      "learning",
+      "divide",
+      "interface"
+    ],
+    "pairs": {
+      "digital": "transformation",
+      "machine": "learning",
+      "user-friendly": "interface"
+    },
+    "explanation": "'digital divide' means the gap between people who can access technology and those who cannot. 'machine learning' means AI systems that improve through experience. 'user-friendly interface' means easy-to-use system for interacting with software. 'digital transformation' means the change from traditional to digital methods."
+  },
+  {
+    "id": "CM004",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "cultural",
+      "travel",
+      "local",
+      "scenic"
+    ],
+    "right": [
+      "landscape",
+      "cuisine",
+      "restrictions",
+      "immersion"
+    ],
+    "pairs": {
+      "cultural": "immersion",
+      "travel": "restrictions",
+      "local": "cuisine",
+      "scenic": "landscape"
+    },
+    "explanation": "'cultural immersion' means deep involvement in a new culture. 'travel restrictions' means rules limiting where or how you travel. 'local cuisine' means food specific to a region. 'scenic landscape' means beautiful natural scenery."
+  },
+  {
+    "id": "CM005",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "carbon",
+      "renewable",
+      "wildlife",
+      "sustainable"
+    ],
+    "right": [
+      "energy",
+      "lifestyle",
+      "footprint",
+      "conservation"
+    ],
+    "pairs": {
+      "carbon": "footprint",
+      "renewable": "energy",
+      "wildlife": "conservation",
+      "sustainable": "lifestyle"
+    },
+    "explanation": "'carbon footprint' means amount of carbon dioxide emissions caused by an individual or organisation. 'renewable energy' means energy from sources that are naturally replenished. 'wildlife conservation' means protecting animals and their habitats. 'sustainable lifestyle' means living in a way that does not harm the environment."
+  },
+  {
+    "id": "CM006",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "globalisation",
+      "social",
+      "cultural",
+      "cultural"
+    ],
+    "right": [
+      "effects",
+      "etiquette",
+      "exchange",
+      "heritage"
+    ],
+    "pairs": {
+      "globalisation": "effects",
+      "social": "etiquette",
+      "cultural": "exchange"
+    },
+    "explanation": "'globalisation effects' means changes caused by worldwide integration. 'social etiquette' means rules for polite behaviour in society. 'cultural heritage' means traditions, values and artefacts from the past. 'cultural exchange' means sharing ideas and traditions between cultures."
+  },
+  {
+    "id": "CM007",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "social",
+      "population",
+      "healthcare",
+      "gender"
+    ],
+    "right": [
+      "ageing",
+      "access",
+      "justice",
+      "equality"
+    ],
+    "pairs": {
+      "social": "justice",
+      "population": "ageing",
+      "healthcare": "access",
+      "gender": "equality"
+    },
+    "explanation": "'social justice' means fair and equal treatment of all members of society. 'population ageing' means increase in the average age of society. 'healthcare access' means ability to obtain medical services. 'gender equality' means equal rights and opportunities for all genders."
+  },
+  {
+    "id": "CM008",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "retirement",
+      "professional",
+      "higher",
+      "career"
+    ],
+    "right": [
+      "advancement",
+      "plan",
+      "growth",
+      "education"
+    ],
+    "pairs": {
+      "retirement": "plan",
+      "professional": "growth",
+      "higher": "education",
+      "career": "advancement"
+    },
+    "explanation": "'retirement plan' means arrangements for life after stopping work. 'professional growth' means advancement in one's career. 'higher education' means education at college or university level. 'career advancement' means progress to more responsible or better paid positions."
+  },
+  {
+    "id": "CM009",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "hometown",
+      "family",
+      "daily",
+      "extended"
+    ],
+    "right": [
+      "pride",
+      "family",
+      "routine",
+      "tradition"
+    ],
+    "pairs": {
+      "hometown": "pride",
+      "family": "tradition",
+      "daily": "routine",
+      "extended": "family"
+    },
+    "explanation": "'hometown pride' means pride in the place where you grew up. 'family tradition' means custom passed down in a family. 'daily routine' means regular activities you do every day. 'extended family' means relatives outside the immediate family."
+  },
+  {
+    "id": "CM010",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "adrenaline",
+      "leisure",
+      "artistic",
+      "creative"
+    ],
+    "right": [
+      "activity",
+      "rush",
+      "hobby",
+      "pursuit"
+    ],
+    "pairs": {
+      "adrenaline": "rush",
+      "leisure": "activity",
+      "artistic": "pursuit",
+      "creative": "hobby"
+    },
+    "explanation": "'adrenaline rush' means feeling of excitement and energy. 'leisure activity' means activity you do for fun. 'artistic pursuit' means creative activity like painting or music. 'creative hobby' means pastime involving creativity."
+  },
+  {
+    "id": "CM011",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "self-care",
+      "relieve",
+      "processed",
+      "nutritional"
+    ],
+    "right": [
+      "stress",
+      "food",
+      "routine",
+      "value"
+    ],
+    "pairs": {
+      "self-care": "routine",
+      "relieve": "stress",
+      "processed": "food",
+      "nutritional": "value"
+    },
+    "explanation": "'self-care routine' means activities to look after yourself. 'relieve stress' means reduce feelings of tension and anxiety. 'processed food' means food that has been altered with chemicals or machines. 'nutritional value' means how healthy a food is."
+  },
+  {
+    "id": "CM012",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "leadership",
+      "gender",
+      "career",
+      "white-collar"
+    ],
+    "right": [
+      "job",
+      "qualities",
+      "prospects",
+      "pay gap"
+    ],
+    "pairs": {
+      "leadership": "qualities",
+      "gender": "pay gap",
+      "career": "prospects",
+      "white-collar": "job"
+    },
+    "explanation": "'leadership qualities' means skills or traits that make someone a good leader. 'gender pay gap' means difference in pay between men and women. 'career prospects' means chances for success in your career. 'white-collar job' means professional or office work."
+  },
+  {
+    "id": "CM013",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "digital",
+      "data",
+      "user-friendly",
+      "virtual"
+    ],
+    "right": [
+      "divide",
+      "interface",
+      "protection",
+      "reality"
+    ],
+    "pairs": {
+      "digital": "divide",
+      "data": "protection",
+      "user-friendly": "interface",
+      "virtual": "reality"
+    },
+    "explanation": "'digital divide' means the gap between people who can access technology and those who cannot. 'data protection' means safeguarding personal information. 'user-friendly interface' means easy-to-use system for interacting with software. 'virtual reality' means computer-generated simulations of real environments."
+  },
+  {
+    "id": "CM014",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "accommodation",
+      "tourist",
+      "public",
+      "cultural"
+    ],
+    "right": [
+      "attraction",
+      "transport",
+      "options",
+      "immersion"
+    ],
+    "pairs": {
+      "accommodation": "options",
+      "tourist": "attraction",
+      "public": "transport",
+      "cultural": "immersion"
+    },
+    "explanation": "'accommodation options' means places to stay while traveling. 'tourist attraction' means place that draws visitors. 'public transport' means buses, trains and other shared transportation. 'cultural immersion' means deep involvement in a new culture."
+  },
+  {
+    "id": "CM015",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "biodiversity",
+      "renewable",
+      "eco-friendly",
+      "environmental"
+    ],
+    "right": [
+      "loss",
+      "awareness",
+      "energy",
+      "practices"
+    ],
+    "pairs": {
+      "biodiversity": "loss",
+      "renewable": "energy",
+      "eco-friendly": "practices",
+      "environmental": "awareness"
+    },
+    "explanation": "'biodiversity loss' means decline in the variety of life. 'renewable energy' means energy from sources that are naturally replenished. 'eco-friendly practices' means actions that are good for the environment. 'environmental awareness' means knowledge and concern about the environment."
+  },
+  {
+    "id": "CM016",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "cultural",
+      "artistic",
+      "cultural",
+      "globalisation"
+    ],
+    "right": [
+      "expression",
+      "exchange",
+      "identity",
+      "effects"
+    ],
+    "pairs": {
+      "cultural": "identity",
+      "artistic": "expression",
+      "globalisation": "effects"
+    },
+    "explanation": "'cultural exchange' means sharing ideas and traditions between cultures. 'artistic expression' means creative ways of showing feelings and ideas. 'cultural identity' means sense of belonging to a particular culture. 'globalisation effects' means changes caused by worldwide integration."
+  },
+  {
+    "id": "CM017",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "poverty",
+      "affordable",
+      "population",
+      "education"
+    ],
+    "right": [
+      "ageing",
+      "line",
+      "inequality",
+      "housing"
+    ],
+    "pairs": {
+      "poverty": "line",
+      "affordable": "housing",
+      "population": "ageing",
+      "education": "inequality"
+    },
+    "explanation": "'poverty line' means minimum income needed to cover basic needs. 'affordable housing' means homes that are not too expensive. 'population ageing' means increase in the average age of society. 'education inequality' means differences in educational opportunities."
+  },
+  {
+    "id": "CM018",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "community",
+      "higher",
+      "lifelong",
+      "retirement"
+    ],
+    "right": [
+      "education",
+      "plan",
+      "service",
+      "learning"
+    ],
+    "pairs": {
+      "community": "service",
+      "higher": "education",
+      "lifelong": "learning",
+      "retirement": "plan"
+    },
+    "explanation": "'community service' means voluntary work for the benefit of others. 'higher education' means education at college or university level. 'lifelong learning' means continuing to learn throughout life. 'retirement plan' means arrangements for life after stopping work."
+  },
+  {
+    "id": "CM019",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "role",
+      "personal",
+      "personal",
+      "family"
+    ],
+    "right": [
+      "model",
+      "background",
+      "interests",
+      "tradition"
+    ],
+    "pairs": {
+      "role": "model",
+      "personal": "interests",
+      "family": "tradition"
+    },
+    "explanation": "'role model' means person you admire and try to imitate. 'personal background' means your life history and experiences. 'personal interests' means things you enjoy doing. 'family tradition' means custom passed down in a family."
+  },
+  {
+    "id": "CM020",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "cooking",
+      "musical",
+      "adrenaline",
+      "fitness"
+    ],
+    "right": [
+      "instrument",
+      "passion",
+      "routine",
+      "rush"
+    ],
+    "pairs": {
+      "cooking": "passion",
+      "musical": "instrument",
+      "adrenaline": "rush",
+      "fitness": "routine"
+    },
+    "explanation": "'cooking passion' means strong interest in preparing food. 'musical instrument' means device used to produce music. 'adrenaline rush' means feeling of excitement and energy. 'fitness routine' means regular exercise plan."
+  },
+  {
+    "id": "CM021",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "nutritional",
+      "aerobic",
+      "physical",
+      "mental"
+    ],
+    "right": [
+      "exercise",
+      "value",
+      "wellbeing",
+      "wellbeing"
+    ],
+    "pairs": {
+      "nutritional": "value",
+      "aerobic": "exercise",
+      "physical": "wellbeing",
+      "mental": "wellbeing"
+    },
+    "explanation": "'nutritional value' means how healthy a food is. 'aerobic exercise' means exercise that increases your heart and breathing rate. 'physical wellbeing' means good health in your body. 'mental wellbeing' means good health in your mind."
+  },
+  {
+    "id": "CM022",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "sabbatical",
+      "job",
+      "blue-collar",
+      "gender"
+    ],
+    "right": [
+      "job",
+      "leave",
+      "security",
+      "pay gap"
+    ],
+    "pairs": {
+      "sabbatical": "leave",
+      "job": "security",
+      "blue-collar": "job",
+      "gender": "pay gap"
+    },
+    "explanation": "'sabbatical leave' means a long break from work for study or travel. 'job security' means the likelihood of keeping your job. 'blue-collar job' means manual or physical work. 'gender pay gap' means difference in pay between men and women."
+  },
+  {
+    "id": "CM023",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "digital",
+      "digital",
+      "data",
+      "virtual"
+    ],
+    "right": [
+      "transformation",
+      "reality",
+      "protection",
+      "divide"
+    ],
+    "pairs": {
+      "digital": "divide",
+      "data": "protection",
+      "virtual": "reality"
+    },
+    "explanation": "'digital transformation' means the change from traditional to digital methods. 'digital divide' means the gap between people who can access technology and those who cannot. 'data protection' means safeguarding personal information. 'virtual reality' means computer-generated simulations of real environments."
+  },
+  {
+    "id": "CM024",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "local",
+      "travel",
+      "cultural",
+      "sustainable"
+    ],
+    "right": [
+      "cuisine",
+      "restrictions",
+      "tourism",
+      "immersion"
+    ],
+    "pairs": {
+      "local": "cuisine",
+      "travel": "restrictions",
+      "cultural": "immersion",
+      "sustainable": "tourism"
+    },
+    "explanation": "'local cuisine' means food specific to a region. 'travel restrictions' means rules limiting where or how you travel. 'cultural immersion' means deep involvement in a new culture. 'sustainable tourism' means travel that protects the environment and benefits locals."
+  },
+  {
+    "id": "CM025",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "biodiversity",
+      "sustainable",
+      "wildlife",
+      "deforestation"
+    ],
+    "right": [
+      "conservation",
+      "lifestyle",
+      "loss",
+      "rate"
+    ],
+    "pairs": {
+      "biodiversity": "loss",
+      "sustainable": "lifestyle",
+      "wildlife": "conservation",
+      "deforestation": "rate"
+    },
+    "explanation": "'biodiversity loss' means decline in the variety of life. 'sustainable lifestyle' means living in a way that does not harm the environment. 'wildlife conservation' means protecting animals and their habitats. 'deforestation rate' means speed at which forests are destroyed."
+  },
+  {
+    "id": "CM026",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "ancient",
+      "cultural",
+      "culinary",
+      "globalisation"
+    ],
+    "right": [
+      "identity",
+      "effects",
+      "tradition",
+      "architecture"
+    ],
+    "pairs": {
+      "ancient": "architecture",
+      "cultural": "identity",
+      "culinary": "tradition",
+      "globalisation": "effects"
+    },
+    "explanation": "'ancient architecture' means old buildings and design styles. 'cultural identity' means sense of belonging to a particular culture. 'culinary tradition' means cooking practices and dishes passed down through generations. 'globalisation effects' means changes caused by worldwide integration."
+  },
+  {
+    "id": "CM027",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "affordable",
+      "healthcare",
+      "unemployment",
+      "poverty"
+    ],
+    "right": [
+      "line",
+      "housing",
+      "access",
+      "rate"
+    ],
+    "pairs": {
+      "affordable": "housing",
+      "healthcare": "access",
+      "unemployment": "rate",
+      "poverty": "line"
+    },
+    "explanation": "'affordable housing' means homes that are not too expensive. 'healthcare access' means ability to obtain medical services. 'unemployment rate' means percentage of people without jobs. 'poverty line' means minimum income needed to cover basic needs."
+  },
+  {
+    "id": "CM028",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "skill",
+      "higher",
+      "personal",
+      "career"
+    ],
+    "right": [
+      "education",
+      "development",
+      "advancement",
+      "acquisition"
+    ],
+    "pairs": {
+      "skill": "acquisition",
+      "higher": "education",
+      "personal": "development",
+      "career": "advancement"
+    },
+    "explanation": "'skill acquisition' means learning new abilities. 'higher education' means education at college or university level. 'personal development' means improving yourself and your abilities. 'career advancement' means progress to more responsible or better paid positions."
+  },
+  {
+    "id": "CM029",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "role",
+      "family",
+      "personal",
+      "personal"
+    ],
+    "right": [
+      "model",
+      "interests",
+      "tradition",
+      "background"
+    ],
+    "pairs": {
+      "role": "model",
+      "family": "tradition",
+      "personal": "background"
+    },
+    "explanation": "'role model' means person you admire and try to imitate. 'family tradition' means custom passed down in a family. 'personal interests' means things you enjoy doing. 'personal background' means your life history and experiences."
+  },
+  {
+    "id": "CM030",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "leisure",
+      "creative",
+      "cooking",
+      "fitness"
+    ],
+    "right": [
+      "activity",
+      "hobby",
+      "routine",
+      "passion"
+    ],
+    "pairs": {
+      "leisure": "activity",
+      "creative": "hobby",
+      "cooking": "passion",
+      "fitness": "routine"
+    },
+    "explanation": "'leisure activity' means activity you do for fun. 'creative hobby' means pastime involving creativity. 'cooking passion' means strong interest in preparing food. 'fitness routine' means regular exercise plan."
+  },
+  {
+    "id": "CM031",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "sedentary",
+      "nutritional",
+      "processed",
+      "self-care"
+    ],
+    "right": [
+      "routine",
+      "value",
+      "food",
+      "lifestyle"
+    ],
+    "pairs": {
+      "sedentary": "lifestyle",
+      "nutritional": "value",
+      "processed": "food",
+      "self-care": "routine"
+    },
+    "explanation": "'sedentary lifestyle' means a way of living with little or no physical activity. 'nutritional value' means how healthy a food is. 'processed food' means food that has been altered with chemicals or machines. 'self-care routine' means activities to look after yourself."
+  },
+  {
+    "id": "CM032",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "job",
+      "vocational",
+      "pivot",
+      "sabbatical"
+    ],
+    "right": [
+      "career",
+      "security",
+      "leave",
+      "training"
+    ],
+    "pairs": {
+      "job": "security",
+      "vocational": "training",
+      "pivot": "career",
+      "sabbatical": "leave"
+    },
+    "explanation": "'job security' means the likelihood of keeping your job. 'vocational training' means education for specific jobs or skills. 'pivot career' means change the direction of your career. 'sabbatical leave' means a long break from work for study or travel."
+  },
+  {
+    "id": "CM033",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "wireless",
+      "virtual",
+      "digital",
+      "machine"
+    ],
+    "right": [
+      "transformation",
+      "connectivity",
+      "reality",
+      "learning"
+    ],
+    "pairs": {
+      "wireless": "connectivity",
+      "virtual": "reality",
+      "digital": "transformation",
+      "machine": "learning"
+    },
+    "explanation": "'wireless connectivity' means internet connection without cables. 'virtual reality' means computer-generated simulations of real environments. 'digital transformation' means the change from traditional to digital methods. 'machine learning' means AI systems that improve through experience."
+  },
+  {
+    "id": "CM034",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "accommodation",
+      "sustainable",
+      "travel",
+      "scenic"
+    ],
+    "right": [
+      "options",
+      "landscape",
+      "tourism",
+      "itinerary"
+    ],
+    "pairs": {
+      "accommodation": "options",
+      "sustainable": "tourism",
+      "travel": "itinerary",
+      "scenic": "landscape"
+    },
+    "explanation": "'accommodation options' means places to stay while traveling. 'sustainable tourism' means travel that protects the environment and benefits locals. 'travel itinerary' means a plan for a journey. 'scenic landscape' means beautiful natural scenery."
+  },
+  {
+    "id": "CM035",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "carbon",
+      "biodiversity",
+      "climate",
+      "renewable"
+    ],
+    "right": [
+      "change",
+      "footprint",
+      "energy",
+      "loss"
+    ],
+    "pairs": {
+      "carbon": "footprint",
+      "biodiversity": "loss",
+      "climate": "change",
+      "renewable": "energy"
+    },
+    "explanation": "'carbon footprint' means amount of carbon dioxide emissions caused by an individual or organisation. 'biodiversity loss' means decline in the variety of life. 'climate change' means long-term shifts in temperatures and weather patterns. 'renewable energy' means energy from sources that are naturally replenished."
+  },
+  {
+    "id": "CM036",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "ancient",
+      "folk",
+      "culinary",
+      "social"
+    ],
+    "right": [
+      "architecture",
+      "music",
+      "tradition",
+      "etiquette"
+    ],
+    "pairs": {
+      "ancient": "architecture",
+      "folk": "music",
+      "culinary": "tradition",
+      "social": "etiquette"
+    },
+    "explanation": "'ancient architecture' means old buildings and design styles. 'folk music' means traditional music of a particular group. 'culinary tradition' means cooking practices and dishes passed down through generations. 'social etiquette' means rules for polite behaviour in society."
+  },
+  {
+    "id": "CM037",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "population",
+      "social",
+      "education",
+      "healthcare"
+    ],
+    "right": [
+      "mobility",
+      "access",
+      "ageing",
+      "inequality"
+    ],
+    "pairs": {
+      "population": "ageing",
+      "social": "mobility",
+      "education": "inequality",
+      "healthcare": "access"
+    },
+    "explanation": "'population ageing' means increase in the average age of society. 'social mobility' means ability to move between social classes. 'education inequality' means differences in educational opportunities. 'healthcare access' means ability to obtain medical services."
+  },
+  {
+    "id": "CM038",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "professional",
+      "lifelong",
+      "retirement",
+      "skill"
+    ],
+    "right": [
+      "learning",
+      "acquisition",
+      "growth",
+      "plan"
+    ],
+    "pairs": {
+      "professional": "growth",
+      "lifelong": "learning",
+      "retirement": "plan",
+      "skill": "acquisition"
+    },
+    "explanation": "'professional growth' means advancement in one's career. 'lifelong learning' means continuing to learn throughout life. 'retirement plan' means arrangements for life after stopping work. 'skill acquisition' means learning new abilities."
+  },
+  {
+    "id": "CM039",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "family",
+      "close-knit",
+      "childhood",
+      "personal"
+    ],
+    "right": [
+      "background",
+      "family",
+      "tradition",
+      "memories"
+    ],
+    "pairs": {
+      "family": "tradition",
+      "close-knit": "family",
+      "childhood": "memories",
+      "personal": "background"
+    },
+    "explanation": "'family tradition' means custom passed down in a family. 'close-knit family' means family whose members have strong relationships. 'childhood memories' means recollections of your early years. 'personal background' means your life history and experiences."
+  },
+  {
+    "id": "CM040",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "musical",
+      "intellectual",
+      "time-consuming",
+      "cooking"
+    ],
+    "right": [
+      "passion",
+      "instrument",
+      "pursuit",
+      "hobby"
+    ],
+    "pairs": {
+      "musical": "instrument",
+      "intellectual": "pursuit",
+      "time-consuming": "hobby",
+      "cooking": "passion"
+    },
+    "explanation": "'musical instrument' means device used to produce music. 'intellectual pursuit' means activity that stimulates the mind. 'time-consuming hobby' means pastime that takes a lot of time. 'cooking passion' means strong interest in preparing food."
+  },
+  {
+    "id": "CM041",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "balanced",
+      "nutritional",
+      "mental",
+      "relieve"
+    ],
+    "right": [
+      "diet",
+      "value",
+      "stress",
+      "wellbeing"
+    ],
+    "pairs": {
+      "balanced": "diet",
+      "nutritional": "value",
+      "mental": "wellbeing",
+      "relieve": "stress"
+    },
+    "explanation": "'balanced diet' means eating the right proportions of different foods. 'nutritional value' means how healthy a food is. 'mental wellbeing' means good health in your mind. 'relieve stress' means reduce feelings of tension and anxiety."
+  },
+  {
+    "id": "CM042",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "vocational",
+      "pivot",
+      "leadership",
+      "gender"
+    ],
+    "right": [
+      "training",
+      "pay gap",
+      "qualities",
+      "career"
+    ],
+    "pairs": {
+      "vocational": "training",
+      "pivot": "career",
+      "leadership": "qualities",
+      "gender": "pay gap"
+    },
+    "explanation": "'vocational training' means education for specific jobs or skills. 'pivot career' means change the direction of your career. 'leadership qualities' means skills or traits that make someone a good leader. 'gender pay gap' means difference in pay between men and women."
+  },
+  {
+    "id": "CM043",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "high-speed",
+      "artificial",
+      "virtual",
+      "data"
+    ],
+    "right": [
+      "protection",
+      "intelligence",
+      "reality",
+      "internet"
+    ],
+    "pairs": {
+      "high-speed": "internet",
+      "artificial": "intelligence",
+      "virtual": "reality",
+      "data": "protection"
+    },
+    "explanation": "'high-speed internet' means fast internet connection. 'artificial intelligence' means computer systems that perform tasks normally requiring human intelligence. 'virtual reality' means computer-generated simulations of real environments. 'data protection' means safeguarding personal information."
+  },
+  {
+    "id": "CM044",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "public",
+      "travel",
+      "travel",
+      "tourist"
+    ],
+    "right": [
+      "attraction",
+      "restrictions",
+      "transport",
+      "companion"
+    ],
+    "pairs": {
+      "public": "transport",
+      "travel": "restrictions",
+      "tourist": "attraction"
+    },
+    "explanation": "'public transport' means buses, trains and other shared transportation. 'travel companion' means someone who travels with you. 'travel restrictions' means rules limiting where or how you travel. 'tourist attraction' means place that draws visitors."
+  },
+  {
+    "id": "CM045",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "sustainable",
+      "climate",
+      "renewable",
+      "carbon"
+    ],
+    "right": [
+      "change",
+      "lifestyle",
+      "footprint",
+      "energy"
+    ],
+    "pairs": {
+      "sustainable": "lifestyle",
+      "climate": "change",
+      "renewable": "energy",
+      "carbon": "footprint"
+    },
+    "explanation": "'sustainable lifestyle' means living in a way that does not harm the environment. 'climate change' means long-term shifts in temperatures and weather patterns. 'renewable energy' means energy from sources that are naturally replenished. 'carbon footprint' means amount of carbon dioxide emissions caused by an individual or organisation."
+  },
+  {
+    "id": "CM046",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "ancient",
+      "culinary",
+      "cultural",
+      "artistic"
+    ],
+    "right": [
+      "tradition",
+      "identity",
+      "expression",
+      "architecture"
+    ],
+    "pairs": {
+      "ancient": "architecture",
+      "culinary": "tradition",
+      "cultural": "identity",
+      "artistic": "expression"
+    },
+    "explanation": "'ancient architecture' means old buildings and design styles. 'culinary tradition' means cooking practices and dishes passed down through generations. 'cultural identity' means sense of belonging to a particular culture. 'artistic expression' means creative ways of showing feelings and ideas."
+  },
+  {
+    "id": "CM047",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "unemployment",
+      "social",
+      "population",
+      "income"
+    ],
+    "right": [
+      "ageing",
+      "justice",
+      "disparity",
+      "rate"
+    ],
+    "pairs": {
+      "unemployment": "rate",
+      "social": "justice",
+      "population": "ageing",
+      "income": "disparity"
+    },
+    "explanation": "'unemployment rate' means percentage of people without jobs. 'social justice' means fair and equal treatment of all members of society. 'population ageing' means increase in the average age of society. 'income disparity' means gap between rich and poor."
+  },
+  {
+    "id": "CM048",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "entrepreneurial",
+      "community",
+      "financial",
+      "career"
+    ],
+    "right": [
+      "venture",
+      "advancement",
+      "service",
+      "stability"
+    ],
+    "pairs": {
+      "entrepreneurial": "venture",
+      "community": "service",
+      "financial": "stability",
+      "career": "advancement"
+    },
+    "explanation": "'entrepreneurial venture' means starting and running your own business. 'community service' means voluntary work for the benefit of others. 'financial stability' means having enough money to live without worry. 'career advancement' means progress to more responsible or better paid positions."
+  },
+  {
+    "id": "CM049",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "childhood",
+      "extended",
+      "hometown",
+      "daily"
+    ],
+    "right": [
+      "routine",
+      "memories",
+      "pride",
+      "family"
+    ],
+    "pairs": {
+      "childhood": "memories",
+      "extended": "family",
+      "hometown": "pride",
+      "daily": "routine"
+    },
+    "explanation": "'childhood memories' means recollections of your early years. 'extended family' means relatives outside the immediate family. 'hometown pride' means pride in the place where you grew up. 'daily routine' means regular activities you do every day."
+  },
+  {
+    "id": "CM050",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "adrenaline",
+      "outdoor",
+      "leisure",
+      "time-consuming"
+    ],
+    "right": [
+      "activity",
+      "rush",
+      "adventure",
+      "hobby"
+    ],
+    "pairs": {
+      "adrenaline": "rush",
+      "outdoor": "adventure",
+      "leisure": "activity",
+      "time-consuming": "hobby"
+    },
+    "explanation": "'adrenaline rush' means feeling of excitement and energy. 'outdoor adventure' means exciting activity done outside. 'leisure activity' means activity you do for fun. 'time-consuming hobby' means pastime that takes a lot of time."
+  },
+  {
+    "id": "CM051",
+    "type": "collocation_matching",
+    "topic": "Health and Fitness",
+    "left": [
+      "physical",
+      "balanced",
+      "relieve",
+      "nutritional"
+    ],
+    "right": [
+      "wellbeing",
+      "value",
+      "stress",
+      "diet"
+    ],
+    "pairs": {
+      "physical": "wellbeing",
+      "balanced": "diet",
+      "relieve": "stress",
+      "nutritional": "value"
+    },
+    "explanation": "'physical wellbeing' means good health in your body. 'balanced diet' means eating the right proportions of different foods. 'relieve stress' means reduce feelings of tension and anxiety. 'nutritional value' means how healthy a food is."
+  },
+  {
+    "id": "CM052",
+    "type": "collocation_matching",
+    "topic": "Work and Education",
+    "left": [
+      "career",
+      "vocational",
+      "pivot",
+      "leadership"
+    ],
+    "right": [
+      "qualities",
+      "career",
+      "training",
+      "break"
+    ],
+    "pairs": {
+      "career": "break",
+      "vocational": "training",
+      "pivot": "career",
+      "leadership": "qualities"
+    },
+    "explanation": "'career break' means a pause in working life. 'vocational training' means education for specific jobs or skills. 'pivot career' means change the direction of your career. 'leadership qualities' means skills or traits that make someone a good leader."
+  },
+  {
+    "id": "CM053",
+    "type": "collocation_matching",
+    "topic": "Technology",
+    "left": [
+      "digital",
+      "virtual",
+      "cutting-edge",
+      "artificial"
+    ],
+    "right": [
+      "transformation",
+      "technology",
+      "intelligence",
+      "reality"
+    ],
+    "pairs": {
+      "digital": "transformation",
+      "virtual": "reality",
+      "cutting-edge": "technology",
+      "artificial": "intelligence"
+    },
+    "explanation": "'digital transformation' means the change from traditional to digital methods. 'virtual reality' means computer-generated simulations of real environments. 'cutting-edge technology' means the most advanced innovations. 'artificial intelligence' means computer systems that perform tasks normally requiring human intelligence."
+  },
+  {
+    "id": "CM054",
+    "type": "collocation_matching",
+    "topic": "Travel and Tourism",
+    "left": [
+      "local",
+      "sustainable",
+      "scenic",
+      "travel"
+    ],
+    "right": [
+      "tourism",
+      "landscape",
+      "restrictions",
+      "cuisine"
+    ],
+    "pairs": {
+      "local": "cuisine",
+      "sustainable": "tourism",
+      "scenic": "landscape",
+      "travel": "restrictions"
+    },
+    "explanation": "'local cuisine' means food specific to a region. 'sustainable tourism' means travel that protects the environment and benefits locals. 'scenic landscape' means beautiful natural scenery. 'travel restrictions' means rules limiting where or how you travel."
+  },
+  {
+    "id": "CM055",
+    "type": "collocation_matching",
+    "topic": "Environment",
+    "left": [
+      "eco-friendly",
+      "environmental",
+      "sustainable",
+      "renewable"
+    ],
+    "right": [
+      "practices",
+      "energy",
+      "lifestyle",
+      "awareness"
+    ],
+    "pairs": {
+      "eco-friendly": "practices",
+      "environmental": "awareness",
+      "sustainable": "lifestyle",
+      "renewable": "energy"
+    },
+    "explanation": "'eco-friendly practices' means actions that are good for the environment. 'environmental awareness' means knowledge and concern about the environment. 'sustainable lifestyle' means living in a way that does not harm the environment. 'renewable energy' means energy from sources that are naturally replenished."
+  },
+  {
+    "id": "CM056",
+    "type": "collocation_matching",
+    "topic": "Culture and Traditions",
+    "left": [
+      "cultural",
+      "culinary",
+      "cultural",
+      "cultural"
+    ],
+    "right": [
+      "heritage",
+      "identity",
+      "exchange",
+      "tradition"
+    ],
+    "pairs": {
+      "cultural": "heritage",
+      "culinary": "tradition"
+    },
+    "explanation": "'cultural identity' means sense of belonging to a particular culture. 'culinary tradition' means cooking practices and dishes passed down through generations. 'cultural exchange' means sharing ideas and traditions between cultures. 'cultural heritage' means traditions, values and artefacts from the past."
+  },
+  {
+    "id": "CM057",
+    "type": "collocation_matching",
+    "topic": "Social Issues",
+    "left": [
+      "poverty",
+      "education",
+      "income",
+      "gender"
+    ],
+    "right": [
+      "equality",
+      "inequality",
+      "disparity",
+      "line"
+    ],
+    "pairs": {
+      "poverty": "line",
+      "education": "inequality",
+      "income": "disparity",
+      "gender": "equality"
+    },
+    "explanation": "'poverty line' means minimum income needed to cover basic needs. 'education inequality' means differences in educational opportunities. 'income disparity' means gap between rich and poor. 'gender equality' means equal rights and opportunities for all genders."
+  },
+  {
+    "id": "CM058",
+    "type": "collocation_matching",
+    "topic": "Future Plans",
+    "left": [
+      "retirement",
+      "entrepreneurial",
+      "professional",
+      "community"
+    ],
+    "right": [
+      "plan",
+      "growth",
+      "service",
+      "venture"
+    ],
+    "pairs": {
+      "retirement": "plan",
+      "entrepreneurial": "venture",
+      "professional": "growth",
+      "community": "service"
+    },
+    "explanation": "'retirement plan' means arrangements for life after stopping work. 'entrepreneurial venture' means starting and running your own business. 'professional growth' means advancement in one's career. 'community service' means voluntary work for the benefit of others."
+  },
+  {
+    "id": "CM059",
+    "type": "collocation_matching",
+    "topic": "Personal Information",
+    "left": [
+      "nuclear",
+      "close-knit",
+      "daily",
+      "family"
+    ],
+    "right": [
+      "tradition",
+      "family",
+      "family",
+      "routine"
+    ],
+    "pairs": {
+      "nuclear": "family",
+      "close-knit": "family",
+      "daily": "routine",
+      "family": "tradition"
+    },
+    "explanation": "'nuclear family' means parents and their children only. 'close-knit family' means family whose members have strong relationships. 'daily routine' means regular activities you do every day. 'family tradition' means custom passed down in a family."
+  },
+  {
+    "id": "CM060",
+    "type": "collocation_matching",
+    "topic": "Hobbies and Interests",
+    "left": [
+      "intellectual",
+      "adrenaline",
+      "outdoor",
+      "fitness"
+    ],
+    "right": [
+      "routine",
+      "adventure",
+      "rush",
+      "pursuit"
+    ],
+    "pairs": {
+      "intellectual": "pursuit",
+      "adrenaline": "rush",
+      "outdoor": "adventure",
+      "fitness": "routine"
+    },
+    "explanation": "'intellectual pursuit' means activity that stimulates the mind. 'adrenaline rush' means feeling of excitement and energy. 'outdoor adventure' means exciting activity done outside. 'fitness routine' means regular exercise plan."
+  }
+]

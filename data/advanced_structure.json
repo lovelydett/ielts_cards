@@ -1,0 +1,648 @@
+[
+  {
+    "id": "AS001",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "________ I was tired, I decided to go for a run to stay healthy.",
+    "answers": [
+      "Although",
+      "Even though"
+    ],
+    "explanation": "Use a concessive conjunction to show contrast between being tired and going for a run."
+  },
+  {
+    "id": "AS002",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "You won't improve your fitness ________ you adopt a balanced diet and exercise regularly.",
+    "answers": [
+      "unless"
+    ],
+    "explanation": "Use 'unless' to indicate that fitness won't improve without these conditions."
+  },
+  {
+    "id": "AS003",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "He continued his workout ________ he had injured his ankle.",
+    "answers": [
+      "even though",
+      "although"
+    ],
+    "explanation": "Use a concessive conjunction to show he worked out despite injury."
+  },
+  {
+    "id": "AS004",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "______ regular exercise is important, it's equally vital to allow your body to rest.",
+    "answers": [
+      "While"
+    ],
+    "explanation": "Use 'while' to contrast the importance of exercise with the need for rest."
+  },
+  {
+    "id": "AS005",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "I will join the gym ________ the membership fees are affordable.",
+    "answers": [
+      "provided that",
+      "as long as"
+    ],
+    "explanation": "Use a conditional phrase to show you will join only if the fees are affordable."
+  },
+  {
+    "id": "AS006",
+    "type": "advanced_structure",
+    "topic": "Health and Fitness",
+    "sentence": "________ feeling unwell, she still went to the fitness class.",
+    "answers": [
+      "Despite"
+    ],
+    "explanation": "Use 'despite' to indicate she attended the class even though she felt unwell."
+  },
+  {
+    "id": "AS007",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "He accepted the promotion ________ the fact that it meant longer working hours.",
+    "answers": [
+      "despite",
+      "in spite of"
+    ],
+    "explanation": "Use a preposition to show he accepted the promotion even though it meant longer hours."
+  },
+  {
+    "id": "AS008",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "________ his lack of experience, he performed exceptionally well in the new role.",
+    "answers": [
+      "Although",
+      "Even though"
+    ],
+    "explanation": "Use a concessive conjunction to highlight his success despite lack of experience."
+  },
+  {
+    "id": "AS009",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "She decided to quit her job ________ she had no other employment offers.",
+    "answers": [
+      "even though",
+      "although"
+    ],
+    "explanation": "Use a concessive conjunction to indicate she quit despite having no other offers."
+  },
+  {
+    "id": "AS010",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "Employees can work remotely ________ they have a stable internet connection.",
+    "answers": [
+      "provided that",
+      "as long as"
+    ],
+    "explanation": "Use a conditional phrase to state that remote work depends on stable internet."
+  },
+  {
+    "id": "AS011",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "Automation improves efficiency; ________, it may reduce some jobs.",
+    "answers": [
+      "however",
+      "nevertheless"
+    ],
+    "explanation": "Use a linking adverb to contrast positive and negative effects of automation."
+  },
+  {
+    "id": "AS012",
+    "type": "advanced_structure",
+    "topic": "Work and Education",
+    "sentence": "You should update your skills regularly; ________, you might fall behind in your career.",
+    "answers": [
+      "otherwise",
+      "or else"
+    ],
+    "explanation": "Use a connector to indicate negative consequences if skills are not updated."
+  },
+  {
+    "id": "AS013",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "________ technology changes rapidly, we need to keep learning.",
+    "answers": [
+      "Since",
+      "Because"
+    ],
+    "explanation": "Use a reason conjunction to explain why continuous learning is necessary."
+  },
+  {
+    "id": "AS014",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "He spends hours on his smartphone ________ he knows it's bad for his eyes.",
+    "answers": [
+      "even though",
+      "although"
+    ],
+    "explanation": "Use a concessive conjunction to show he uses his smartphone despite knowing it's bad."
+  },
+  {
+    "id": "AS015",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "Virtual reality can be exciting; ________, some people experience motion sickness.",
+    "answers": [
+      "however",
+      "nevertheless"
+    ],
+    "explanation": "Use a linking adverb to contrast the excitement with the negative effect."
+  },
+  {
+    "id": "AS016",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "Artificial intelligence can handle repetitive tasks ________ humans can focus on creativity.",
+    "answers": [
+      "so that"
+    ],
+    "explanation": "Use 'so that' to express purpose."
+  },
+  {
+    "id": "AS017",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "Social media is useful ________ it can also be addictive.",
+    "answers": [
+      "but"
+    ],
+    "explanation": "Use a simple contrast conjunction."
+  },
+  {
+    "id": "AS018",
+    "type": "advanced_structure",
+    "topic": "Technology",
+    "sentence": "You can use public Wi-Fi ________ you avoid logging into sensitive accounts.",
+    "answers": [
+      "provided that",
+      "as long as"
+    ],
+    "explanation": "Use a conditional phrase to warn about using public Wi-Fi."
+  },
+  {
+    "id": "AS019",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "I love visiting crowded tourist spots, ________ my friend prefers secluded places.",
+    "answers": [
+      "whereas",
+      "while"
+    ],
+    "explanation": "Use a contrast conjunction to compare two preferences."
+  },
+  {
+    "id": "AS020",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "We cancelled our trip ________ the weather forecast predicted a storm.",
+    "answers": [
+      "because",
+      "since"
+    ],
+    "explanation": "Use a causal conjunction to explain the cancellation."
+  },
+  {
+    "id": "AS021",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "Take plenty of photos ________ you can remember your journey later.",
+    "answers": [
+      "so that",
+      "in order that"
+    ],
+    "explanation": "Use a purpose conjunction to explain why to take photos."
+  },
+  {
+    "id": "AS022",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "Travel insurance is expensive; ________, it provides peace of mind.",
+    "answers": [
+      "however",
+      "nevertheless"
+    ],
+    "explanation": "Use a linking adverb to contrast cost and benefit."
+  },
+  {
+    "id": "AS023",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "I will go hiking ________ it rains.",
+    "answers": [
+      "even if"
+    ],
+    "explanation": "Use 'even if' to show you will go hiking regardless of the rain."
+  },
+  {
+    "id": "AS024",
+    "type": "advanced_structure",
+    "topic": "Travel and Tourism",
+    "sentence": "You should pack light ________ you'll have to carry your bags yourself.",
+    "answers": [
+      "otherwise"
+    ],
+    "explanation": "Use 'otherwise' to indicate what will happen if you don't pack light."
+  },
+  {
+    "id": "AS025",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "________ we recycle more, waste will continue to accumulate in landfills.",
+    "answers": [
+      "Unless"
+    ],
+    "explanation": "Use 'unless' to express a condition for preventing waste accumulation."
+  },
+  {
+    "id": "AS026",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "Renewable energy can be expensive at first; ________, it saves money over time.",
+    "answers": [
+      "however",
+      "nevertheless"
+    ],
+    "explanation": "Use a linking adverb to contrast initial cost with long-term savings."
+  },
+  {
+    "id": "AS027",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "Plant trees ________ you can help combat climate change.",
+    "answers": [
+      "so that",
+      "in order to"
+    ],
+    "explanation": "Use a purpose clause to explain why to plant trees."
+  },
+  {
+    "id": "AS028",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "Many people ignore environmental issues ________ they understand the consequences.",
+    "answers": [
+      "even though",
+      "although"
+    ],
+    "explanation": "Use a concessive conjunction to show ignorance despite understanding."
+  },
+  {
+    "id": "AS029",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "Governments must act now ________ it will be too late to reverse damage.",
+    "answers": [
+      "otherwise",
+      "or else"
+    ],
+    "explanation": "Use a connector to indicate the negative outcome if action isn't taken."
+  },
+  {
+    "id": "AS030",
+    "type": "advanced_structure",
+    "topic": "Environment",
+    "sentence": "We can protect wildlife ________ we stop destroying their habitats.",
+    "answers": [
+      "only if",
+      "provided that"
+    ],
+    "explanation": "Use a conditional phrase to state the requirement for protecting wildlife."
+  },
+  {
+    "id": "AS031",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "________ globalisation, many traditional customs are fading away.",
+    "answers": [
+      "Because of",
+      "Due to"
+    ],
+    "explanation": "Use a reason preposition phrase to explain why customs are fading."
+  },
+  {
+    "id": "AS032",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "You should respect local customs ________ you might offend people.",
+    "answers": [
+      "otherwise",
+      "or else"
+    ],
+    "explanation": "Use a connector to warn of consequences of not respecting customs."
+  },
+  {
+    "id": "AS033",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "Attending cultural festivals is enjoyable; ________, it helps preserve traditions.",
+    "answers": [
+      "moreover",
+      "in addition"
+    ],
+    "explanation": "Use an additive connector to add information."
+  },
+  {
+    "id": "AS034",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "________ folk music is old, it remains popular among young people.",
+    "answers": [
+      "Although",
+      "Even though"
+    ],
+    "explanation": "Use a concessive conjunction to contrast age with popularity."
+  },
+  {
+    "id": "AS035",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "Artistic expression can be controversial ________ it challenges social norms.",
+    "answers": [
+      "when",
+      "whenever"
+    ],
+    "explanation": "Use a time/condition conjunction to indicate when art becomes controversial."
+  },
+  {
+    "id": "AS036",
+    "type": "advanced_structure",
+    "topic": "Culture and Traditions",
+    "sentence": "We visited temples ________ we learnt about ancient architecture.",
+    "answers": [
+      "where"
+    ],
+    "explanation": "Use a relative clause to indicate location where learning occurred."
+  },
+  {
+    "id": "AS037",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "Income disparity is increasing; ________, many people cannot afford basic needs.",
+    "answers": [
+      "consequently",
+      "as a result"
+    ],
+    "explanation": "Use a linking adverb to show result of increasing income disparity."
+  },
+  {
+    "id": "AS038",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "Education inequality must be addressed ________ every child deserves an equal chance.",
+    "answers": [
+      "because",
+      "since"
+    ],
+    "explanation": "Use a causal conjunction to explain why inequality must be addressed."
+  },
+  {
+    "id": "AS039",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "Unemployment is high; ________ the government needs to create more jobs.",
+    "answers": [
+      "therefore",
+      "hence"
+    ],
+    "explanation": "Use a linking adverb to show result and necessary action."
+  },
+  {
+    "id": "AS040",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "The government increases the minimum wage ________ reduce the number of people living below the poverty line.",
+    "answers": [
+      "to",
+      "in order to",
+      "so as to"
+    ],
+    "explanation": "Use an infinitive phrase to express purpose."
+  },
+  {
+    "id": "AS041",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "Population ageing will place strain on the healthcare system ________ we prepare for it now.",
+    "answers": [
+      "unless"
+    ],
+    "explanation": "Use 'unless' to indicate the need to prepare."
+  },
+  {
+    "id": "AS042",
+    "type": "advanced_structure",
+    "topic": "Social Issues",
+    "sentence": "He is an advocate for social justice ________ he believes in equal opportunities for all.",
+    "answers": [
+      "because"
+    ],
+    "explanation": "Use 'because' to give reason for his advocacy."
+  },
+  {
+    "id": "AS043",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "I will enrol in a master's programme ________ I can specialise in my field.",
+    "answers": [
+      "so that",
+      "in order that"
+    ],
+    "explanation": "Use a purpose conjunction to explain why you will enrol."
+  },
+  {
+    "id": "AS044",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "________ I save enough money, I won't be able to travel around the world.",
+    "answers": [
+      "Unless"
+    ],
+    "explanation": "Use 'unless' to indicate the condition for traveling."
+  },
+  {
+    "id": "AS045",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "She'll start her business ________ she has completed her training course.",
+    "answers": [
+      "after",
+      "once"
+    ],
+    "explanation": "Use a time conjunction to show when she will start."
+  },
+  {
+    "id": "AS046",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "Pursuing higher education is demanding; ________, it opens doors to better career opportunities.",
+    "answers": [
+      "however",
+      "nevertheless"
+    ],
+    "explanation": "Use a linking adverb to contrast the effort with the benefit."
+  },
+  {
+    "id": "AS047",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "You should invest wisely ________ your retirement plan will be secure.",
+    "answers": [
+      "so that"
+    ],
+    "explanation": "Use a purpose conjunction to show why to invest wisely."
+  },
+  {
+    "id": "AS048",
+    "type": "advanced_structure",
+    "topic": "Future Plans",
+    "sentence": "I will continue learning new skills ________ I retire.",
+    "answers": [
+      "until",
+      "till"
+    ],
+    "explanation": "Use a time conjunction to indicate duration."
+  },
+  {
+    "id": "AS049",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "________ I love my family, I sometimes need personal space.",
+    "answers": [
+      "Although",
+      "Even though"
+    ],
+    "explanation": "Use a concessive conjunction to show contrast between love and needing space."
+  },
+  {
+    "id": "AS050",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "She calls her parents every day ________ they live in another country.",
+    "answers": [
+      "even though",
+      "although"
+    ],
+    "explanation": "Use a concessive conjunction to show she calls despite distance."
+  },
+  {
+    "id": "AS051",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "I spend my weekends with friends ________ I can maintain a strong social circle.",
+    "answers": [
+      "so that"
+    ],
+    "explanation": "Use a purpose conjunction to explain why you spend weekends with friends."
+  },
+  {
+    "id": "AS052",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "I visited my hometown ________ I caught up with many old friends.",
+    "answers": [
+      "and"
+    ],
+    "explanation": "Use 'and' to connect two actions."
+  },
+  {
+    "id": "AS053",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "He is shy ________ he enjoys speaking in public.",
+    "answers": [
+      "but"
+    ],
+    "explanation": "Use 'but' to show contrast."
+  },
+  {
+    "id": "AS054",
+    "type": "advanced_structure",
+    "topic": "Personal Information",
+    "sentence": "I will go to the family reunion ________ I have an exam the next day.",
+    "answers": [
+      "even if"
+    ],
+    "explanation": "Use 'even if' to show you will attend regardless of the exam."
+  },
+  {
+    "id": "AS055",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "I joined a painting class ________ improve my artistic skills.",
+    "answers": [
+      "to",
+      "in order to",
+      "so as to"
+    ],
+    "explanation": "Use an infinitive phrase to express purpose."
+  },
+  {
+    "id": "AS056",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "She plays tennis every weekend ________ the weather is cold.",
+    "answers": [
+      "even when",
+      "even if"
+    ],
+    "explanation": "Use a concessive phrase to show she plays despite the weather."
+  },
+  {
+    "id": "AS057",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "I love hiking ________ it allows me to enjoy nature and exercise.",
+    "answers": [
+      "because",
+      "as"
+    ],
+    "explanation": "Use a reason conjunction to explain why you love hiking."
+  },
+  {
+    "id": "AS058",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "Playing a musical instrument is challenging; ________, it is incredibly rewarding.",
+    "answers": [
+      "nevertheless",
+      "however"
+    ],
+    "explanation": "Use a linking adverb to contrast challenge with reward."
+  },
+  {
+    "id": "AS059",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "I read novels ________ they help me relax.",
+    "answers": [
+      "because",
+      "since"
+    ],
+    "explanation": "Use a causal conjunction to explain why you read novels."
+  },
+  {
+    "id": "AS060",
+    "type": "advanced_structure",
+    "topic": "Hobbies and Interests",
+    "sentence": "You will improve at cooking ________ you practise regularly.",
+    "answers": [
+      "if",
+      "provided that",
+      "as long as"
+    ],
+    "explanation": "Use a conditional to show practice is required."
+  }
+]

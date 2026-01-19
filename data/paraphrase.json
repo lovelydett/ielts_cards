@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "PR001",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "People should eat healthy food.",
+    "rewrites": [
+      {
+        "sentence": "It is important that individuals maintain a ___ diet to ensure optimum health and prevent disease.",
+        "answers": [
+          "balanced"
+        ],
+        "explanation": "A balanced diet includes the right proportions of various foods."
+      },
+      {
+        "sentence": "Consuming too much ___ food can have detrimental effects on one's wellbeing and lead to chronic illnesses.",
+        "answers": [
+          "processed"
+        ],
+        "explanation": "Processed food is altered with chemicals or machines."
+      },
+      {
+        "sentence": "Eating a variety of fresh vegetables and fruits boosts ___ wellbeing and supports overall health.",
+        "answers": [
+          "physical"
+        ],
+        "explanation": "Physical wellbeing refers to good health in your body."
+      }
+    ]
+  },
+  {
+    "id": "PR002",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "Exercise helps you stay fit.",
+    "rewrites": [
+      {
+        "sentence": "Regular ___ exercise improves cardiovascular health and increases stamina.",
+        "answers": [
+          "aerobic"
+        ],
+        "explanation": "Aerobic exercise increases heart and breathing rate."
+      },
+      {
+        "sentence": "Working out at the gym is an excellent way to get in ___ and enhance muscular strength.",
+        "answers": [
+          "shape"
+        ],
+        "explanation": "'Get in shape' means to become fit."
+      },
+      {
+        "sentence": "Leading a ___ lifestyle can result in weight gain and other health problems, so exercise is vital.",
+        "answers": [
+          "sedentary"
+        ],
+        "explanation": "A sedentary lifestyle involves little physical activity."
+      }
+    ]
+  },
+  {
+    "id": "PR003",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "Many people suffer from stress because of work.",
+    "rewrites": [
+      {
+        "sentence": "Maintaining a healthy work\u2013life balance helps to ___ stress and improve mental health.",
+        "answers": [
+          "relieve"
+        ],
+        "explanation": "To relieve stress means to reduce feelings of tension."
+      },
+      {
+        "sentence": "Taking up a self-care ___ can mitigate the effects of work-related stress.",
+        "answers": [
+          "routine"
+        ],
+        "explanation": "A self-care routine includes actions to look after yourself."
+      },
+      {
+        "sentence": "Chronic stress can lead to ___ diseases such as hypertension and diabetes.",
+        "answers": [
+          "chronic"
+        ],
+        "explanation": "Chronic diseases are long-lasting illnesses."
+      }
+    ]
+  },
+  {
+    "id": "PR004",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "Being overweight is bad for your health.",
+    "rewrites": [
+      {
+        "sentence": "An ___ epidemic has become a major public health concern in many countries.",
+        "answers": [
+          "obesity"
+        ],
+        "explanation": "An obesity epidemic refers to widespread overweight issues."
+      },
+      {
+        "sentence": "Taking part in ___ exercise can help reduce body fat and improve fitness.",
+        "answers": [
+          "aerobic"
+        ],
+        "explanation": "Aerobic exercise helps burn calories."
+      },
+      {
+        "sentence": "Eating foods with high ___ value supports weight management and overall health.",
+        "answers": [
+          "nutritional"
+        ],
+        "explanation": "Nutritional value indicates how healthy a food is."
+      }
+    ]
+  },
+  {
+    "id": "PR005",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "People should pay attention to mental health.",
+    "rewrites": [
+      {
+        "sentence": "Practising mindfulness can greatly improve ___ wellbeing and reduce anxiety.",
+        "answers": [
+          "mental"
+        ],
+        "explanation": "Mental wellbeing refers to good health in your mind."
+      },
+      {
+        "sentence": "Long working hours and lack of sleep can negatively affect ___ wellbeing.",
+        "answers": [
+          "physical"
+        ],
+        "explanation": "Physical wellbeing involves the health of your body."
+      },
+      {
+        "sentence": "Counselling is an effective part of a self-care ___ for managing stress.",
+        "answers": [
+          "routine"
+        ],
+        "explanation": "A self-care routine can help manage stress."
+      }
+    ]
+  },
+  {
+    "id": "PR006",
+    "type": "paraphrase",
+    "topic": "Health and Fitness",
+    "simple": "Fast food is convenient but unhealthy.",
+    "rewrites": [
+      {
+        "sentence": "Relying on ___ food can lead to weight gain and other health issues.",
+        "answers": [
+          "processed"
+        ],
+        "explanation": "Processed food is altered with chemicals or machines."
+      },
+      {
+        "sentence": "Frequent consumption of ___ food contributes to high salt and sugar intake.",
+        "answers": [
+          "fast"
+        ],
+        "explanation": "Fast food is prepared quickly and often unhealthy."
+      },
+      {
+        "sentence": "Instead of eating out, preparing ___ food ensures better control over ingredients.",
+        "answers": [
+          "homemade"
+        ],
+        "explanation": "Homemade food is cooked at home."
+      }
+    ]
+  },
+  {
+    "id": "PR007",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Many people worry about losing their jobs.",
+    "rewrites": [
+      {
+        "sentence": "Job ___ provides employees with confidence that their positions are safe.",
+        "answers": [
+          "security"
+        ],
+        "explanation": "Job security refers to the likelihood of keeping your job."
+      },
+      {
+        "sentence": "During economic downturns, career ___ can be limited, leading to anxiety about future employment.",
+        "answers": [
+          "prospects"
+        ],
+        "explanation": "Career prospects are chances for success in your career."
+      },
+      {
+        "sentence": "Both white-collar and ___ jobs can be vulnerable to automation.",
+        "answers": [
+          "blue-collar"
+        ],
+        "explanation": "Blue-collar jobs involve manual or physical work."
+      }
+    ]
+  },
+  {
+    "id": "PR008",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Women and men should be paid equally.",
+    "rewrites": [
+      {
+        "sentence": "Closing the ___ pay gap is essential to achieving fairness in the workplace.",
+        "answers": [
+          "gender"
+        ],
+        "explanation": "Gender pay gap is the difference in pay between men and women."
+      },
+      {
+        "sentence": "Promoting ___ equality helps create an inclusive and productive working environment.",
+        "answers": [
+          "gender"
+        ],
+        "explanation": "Gender equality means equal rights and opportunities for all genders."
+      },
+      {
+        "sentence": "Transparent salary structures reduce income ___ between men and women.",
+        "answers": [
+          "disparity"
+        ],
+        "explanation": "Income disparity refers to the gap between rich and poor."
+      }
+    ]
+  },
+  {
+    "id": "PR009",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Sometimes people take time off work.",
+    "rewrites": [
+      {
+        "sentence": "Taking a ___ break can help employees recharge and pursue personal interests.",
+        "answers": [
+          "career"
+        ],
+        "explanation": "A career break is a pause in working life."
+      },
+      {
+        "sentence": "Some professionals apply for ___ leave to study or travel.",
+        "answers": [
+          "sabbatical"
+        ],
+        "explanation": "Sabbatical leave is a long break for study or travel."
+      },
+      {
+        "sentence": "Pivoting to a new ___ can provide fresh opportunities for those unhappy in their current jobs.",
+        "answers": [
+          "career"
+        ],
+        "explanation": "Pivoting your career means changing direction."
+      }
+    ]
+  },
+  {
+    "id": "PR010",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Vocational training is important.",
+    "rewrites": [
+      {
+        "sentence": "Enrolling in ___ training equips learners with practical skills for specific professions.",
+        "answers": [
+          "vocational"
+        ],
+        "explanation": "Vocational training is education for specific jobs."
+      },
+      {
+        "sentence": "Acquiring ___ qualities such as communication and empathy also enhances employability.",
+        "answers": [
+          "leadership"
+        ],
+        "explanation": "Leadership qualities include skills that make someone a good leader."
+      },
+      {
+        "sentence": "Companies often provide staff with professional development programmes to support ___ growth.",
+        "answers": [
+          "professional"
+        ],
+        "explanation": "Professional growth refers to advancement in one's career."
+      }
+    ]
+  },
+  {
+    "id": "PR011",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Technology influences the workplace.",
+    "rewrites": [
+      {
+        "sentence": "Artificial ___ is automating many routine tasks in offices.",
+        "answers": [
+          "intelligence"
+        ],
+        "explanation": "Artificial intelligence refers to computer systems that perform human-like tasks."
+      },
+      {
+        "sentence": "Employees need to adapt to digital ___ to remain competitive.",
+        "answers": [
+          "transformation"
+        ],
+        "explanation": "Digital transformation is the change from traditional to digital methods."
+      },
+      {
+        "sentence": "Learning to use a new user-friendly ___ can improve productivity.",
+        "answers": [
+          "interface"
+        ],
+        "explanation": "A user-friendly interface is easy to use."
+      }
+    ]
+  },
+  {
+    "id": "PR012",
+    "type": "paraphrase",
+    "topic": "Work and Education",
+    "simple": "Some people work from home.",
+    "rewrites": [
+      {
+        "sentence": "Advances in ___ connectivity allow employees to work remotely.",
+        "answers": [
+          "wireless"
+        ],
+        "explanation": "Wireless connectivity is internet access without cables."
+      },
+      {
+        "sentence": "High-speed ___ makes video conferencing from home possible.",
+        "answers": [
+          "internet"
+        ],
+        "explanation": "High-speed internet refers to fast connection speeds."
+      },
+      {
+        "sentence": "Many knowledge workers now rely on ___ platforms to collaborate with colleagues virtually.",
+        "answers": [
+          "online"
+        ],
+        "explanation": "Online platforms are websites or services for specific activities."
+      }
+    ]
+  },
+  {
+    "id": "PR013",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "I like visiting new places.",
+    "rewrites": [
+      {
+        "sentence": "Traveling offers opportunities for cultural ___ and broadens one's perspective.",
+        "answers": [
+          "immersion"
+        ],
+        "explanation": "Cultural immersion means deep involvement in another culture."
+      },
+      {
+        "sentence": "Before going abroad, I always create a detailed ___ itinerary.",
+        "answers": [
+          "travel"
+        ],
+        "explanation": "A travel itinerary is a plan for your trip."
+      },
+      {
+        "sentence": "Exploring a ___ attraction is exciting but can be crowded.",
+        "answers": [
+          "tourist"
+        ],
+        "explanation": "A tourist attraction is a place that draws visitors."
+      }
+    ]
+  },
+  {
+    "id": "PR014",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "Tourism should not harm the environment.",
+    "rewrites": [
+      {
+        "sentence": "Promoting ___ tourism helps protect natural habitats and support local communities.",
+        "answers": [
+          "sustainable"
+        ],
+        "explanation": "Sustainable tourism protects the environment and benefits locals."
+      },
+      {
+        "sentence": "Using ___ transport instead of rental cars reduces carbon emissions during trips.",
+        "answers": [
+          "public"
+        ],
+        "explanation": "Public transport refers to buses, trains and other shared transportation."
+      },
+      {
+        "sentence": "Enjoying the ___ landscape should be balanced with respect for the environment.",
+        "answers": [
+          "scenic"
+        ],
+        "explanation": "A scenic landscape is beautiful natural scenery."
+      }
+    ]
+  },
+  {
+    "id": "PR015",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "Travel can be expensive.",
+    "rewrites": [
+      {
+        "sentence": "Finding affordable ___ options can reduce the overall cost of a trip.",
+        "answers": [
+          "accommodation"
+        ],
+        "explanation": "Accommodation options are places to stay."
+      },
+      {
+        "sentence": "Planning your route carefully can help minimise expenses on your ___ itinerary.",
+        "answers": [
+          "travel"
+        ],
+        "explanation": "A travel itinerary is a plan for your journey."
+      },
+      {
+        "sentence": "Sharing costs with a travel ___ can make holidays more affordable.",
+        "answers": [
+          "companion"
+        ],
+        "explanation": "A travel companion is someone who travels with you."
+      }
+    ]
+  },
+  {
+    "id": "PR016",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "Trying local food is fun.",
+    "rewrites": [
+      {
+        "sentence": "Sampling the local ___ is a highlight of visiting a new city.",
+        "answers": [
+          "cuisine"
+        ],
+        "explanation": "Local cuisine refers to food specific to a region."
+      },
+      {
+        "sentence": "Many dishes are part of the country's culinary ___.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "A culinary tradition is a cooking practice passed down."
+      },
+      {
+        "sentence": "Eating a meal with a travel ___ is a great way to share culture.",
+        "answers": [
+          "companion"
+        ],
+        "explanation": "A travel companion is someone who travels with you."
+      }
+    ]
+  },
+  {
+    "id": "PR017",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "Some people get lost when they travel.",
+    "rewrites": [
+      {
+        "sentence": "Having a well-planned ___ itinerary helps prevent getting lost.",
+        "answers": [
+          "travel"
+        ],
+        "explanation": "A travel itinerary is a plan for your trip."
+      },
+      {
+        "sentence": "Using public ___ can sometimes be confusing in a foreign country.",
+        "answers": [
+          "transport"
+        ],
+        "explanation": "Public transport includes buses, trains and other shared transport."
+      },
+      {
+        "sentence": "A local ___ can guide you through unfamiliar places and keep you on track.",
+        "answers": [
+          "companion"
+        ],
+        "explanation": "A travel companion is someone who accompanies you."
+      }
+    ]
+  },
+  {
+    "id": "PR018",
+    "type": "paraphrase",
+    "topic": "Travel and Tourism",
+    "simple": "Travel teaches you about new cultures.",
+    "rewrites": [
+      {
+        "sentence": "Immersing yourself in another culture fosters ___ immersion and deep understanding.",
+        "answers": [
+          "cultural"
+        ],
+        "explanation": "Cultural immersion means deep involvement in another culture."
+      },
+      {
+        "sentence": "Attending a traditional ___ allows tourists to experience local customs firsthand.",
+        "answers": [
+          "festival"
+        ],
+        "explanation": "A traditional festival is a celebration rooted in historical customs."
+      },
+      {
+        "sentence": "Listening to ___ music during your trip can enhance your appreciation of the culture.",
+        "answers": [
+          "folk"
+        ],
+        "explanation": "Folk music is traditional music of a particular group."
+      }
+    ]
+  },
+  {
+    "id": "PR019",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "We need to use more renewable energy.",
+    "rewrites": [
+      {
+        "sentence": "Investing in ___ energy like solar and wind helps reduce greenhouse gas emissions.",
+        "answers": [
+          "renewable"
+        ],
+        "explanation": "Renewable energy comes from sources that are naturally replenished."
+      },
+      {
+        "sentence": "Reducing our carbon ___ helps fight climate change.",
+        "answers": [
+          "footprint"
+        ],
+        "explanation": "Carbon footprint is the amount of CO2 emissions produced."
+      },
+      {
+        "sentence": "Governments should implement effective ___ programs for household waste.",
+        "answers": [
+          "recycling"
+        ],
+        "explanation": "Recycling programs involve processing waste for reuse."
+      }
+    ]
+  },
+  {
+    "id": "PR020",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "People should care about the planet.",
+    "rewrites": [
+      {
+        "sentence": "Raising ___ awareness among citizens encourages environmentally friendly behaviour.",
+        "answers": [
+          "environmental"
+        ],
+        "explanation": "Environmental awareness is knowledge and concern about the environment."
+      },
+      {
+        "sentence": "Protecting wildlife ___ is critical to preserving biodiversity.",
+        "answers": [
+          "conservation"
+        ],
+        "explanation": "Wildlife conservation is protecting animals and habitats."
+      },
+      {
+        "sentence": "Adopting a ___ lifestyle involves reducing waste and conserving resources.",
+        "answers": [
+          "sustainable"
+        ],
+        "explanation": "A sustainable lifestyle does not harm the environment."
+      }
+    ]
+  },
+  {
+    "id": "PR021",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "Forests are being cut down quickly.",
+    "rewrites": [
+      {
+        "sentence": "The ___ rate in tropical regions is alarmingly high.",
+        "answers": [
+          "deforestation"
+        ],
+        "explanation": "Deforestation rate refers to the speed of forest destruction."
+      },
+      {
+        "sentence": "Loss of forests contributes to ___ change.",
+        "answers": [
+          "climate"
+        ],
+        "explanation": "Climate change refers to long-term shifts in weather patterns."
+      },
+      {
+        "sentence": "Planting trees is one of the most effective eco-friendly ___ to restore ecosystems.",
+        "answers": [
+          "practices"
+        ],
+        "explanation": "Eco-friendly practices are actions that are good for the environment."
+      }
+    ]
+  },
+  {
+    "id": "PR022",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "Animals are in danger due to human activity.",
+    "rewrites": [
+      {
+        "sentence": "Conservationists work tirelessly to prevent ___ loss in protected areas.",
+        "answers": [
+          "biodiversity"
+        ],
+        "explanation": "Biodiversity loss is the decline in the variety of life."
+      },
+      {
+        "sentence": "Climate ___ threatens the habitats of many species.",
+        "answers": [
+          "change"
+        ],
+        "explanation": "Climate change threatens habitats and biodiversity."
+      },
+      {
+        "sentence": "Wildlife ___ campaigns aim to protect endangered animals.",
+        "answers": [
+          "conservation"
+        ],
+        "explanation": "Wildlife conservation protects animals and their habitats."
+      }
+    ]
+  },
+  {
+    "id": "PR023",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "People need to reduce waste.",
+    "rewrites": [
+      {
+        "sentence": "Participating in local ___ programs helps reduce landfill use.",
+        "answers": [
+          "recycling"
+        ],
+        "explanation": "Recycling programs process waste for reuse."
+      },
+      {
+        "sentence": "Choosing reusable items is part of a ___ lifestyle.",
+        "answers": [
+          "sustainable"
+        ],
+        "explanation": "A sustainable lifestyle reduces environmental impact."
+      },
+      {
+        "sentence": "Environmental ___ encourages people to sort and recycle waste correctly.",
+        "answers": [
+          "awareness"
+        ],
+        "explanation": "Environmental awareness is knowledge about environmental issues."
+      }
+    ]
+  },
+  {
+    "id": "PR024",
+    "type": "paraphrase",
+    "topic": "Environment",
+    "simple": "Climate change is a serious issue.",
+    "rewrites": [
+      {
+        "sentence": "Burning fossil fuels increases carbon ___, contributing to global warming.",
+        "answers": [
+          "footprint"
+        ],
+        "explanation": "Carbon footprint is the amount of CO2 emissions produced."
+      },
+      {
+        "sentence": "Scientists warn that ___ change could lead to more extreme weather events.",
+        "answers": [
+          "climate"
+        ],
+        "explanation": "Climate change refers to long-term shifts in weather patterns."
+      },
+      {
+        "sentence": "Developing ___ energy sources is essential to combat climate change.",
+        "answers": [
+          "renewable"
+        ],
+        "explanation": "Renewable energy comes from sources that are naturally replenished."
+      }
+    ]
+  },
+  {
+    "id": "PR025",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "People should learn about their culture.",
+    "rewrites": [
+      {
+        "sentence": "Understanding your cultural ___ helps preserve traditions and identity.",
+        "answers": [
+          "heritage"
+        ],
+        "explanation": "Cultural heritage includes traditions and artefacts from the past."
+      },
+      {
+        "sentence": "Participating in a ___ festival connects you with your community.",
+        "answers": [
+          "traditional"
+        ],
+        "explanation": "A traditional festival is a celebration rooted in historical customs."
+      },
+      {
+        "sentence": "Learning about your cultural ___ can strengthen your sense of belonging.",
+        "answers": [
+          "identity"
+        ],
+        "explanation": "Cultural identity is your sense of belonging to a particular culture."
+      }
+    ]
+  },
+  {
+    "id": "PR026",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "People enjoy music.",
+    "rewrites": [
+      {
+        "sentence": "___ music reflects the traditions and values of a particular group.",
+        "answers": [
+          "Folk",
+          "folk"
+        ],
+        "explanation": "Folk music is traditional music of a group."
+      },
+      {
+        "sentence": "Concertgoers admire the ___ expression of composers and performers.",
+        "answers": [
+          "artistic"
+        ],
+        "explanation": "Artistic expression is a creative way of showing feelings."
+      },
+      {
+        "sentence": "Musical styles today are shaped by the ___ effects of world cultures blending together.",
+        "answers": [
+          "globalisation"
+        ],
+        "explanation": "Globalisation effects refer to changes caused by worldwide integration."
+      }
+    ]
+  },
+  {
+    "id": "PR027",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "Old buildings are important.",
+    "rewrites": [
+      {
+        "sentence": "Many tourists visit cities to see their ___ architecture.",
+        "answers": [
+          "ancient"
+        ],
+        "explanation": "Ancient architecture refers to old buildings and design styles."
+      },
+      {
+        "sentence": "Protecting historical buildings is part of preserving cultural ___.",
+        "answers": [
+          "heritage"
+        ],
+        "explanation": "Cultural heritage includes traditions and historical buildings."
+      },
+      {
+        "sentence": "Restoration projects help maintain the cultural ___ of old neighbourhoods.",
+        "answers": [
+          "identity"
+        ],
+        "explanation": "Cultural identity is the sense of belonging to a culture."
+      }
+    ]
+  },
+  {
+    "id": "PR028",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "Globalisation impacts traditions.",
+    "rewrites": [
+      {
+        "sentence": "The ___ effects can be seen in how festivals are celebrated around the world.",
+        "answers": [
+          "globalisation"
+        ],
+        "explanation": "Globalisation effects refer to changes caused by worldwide integration."
+      },
+      {
+        "sentence": "Cultural ___ allows people to share traditions and learn from one another.",
+        "answers": [
+          "exchange"
+        ],
+        "explanation": "Cultural exchange is sharing ideas and traditions between cultures."
+      },
+      {
+        "sentence": "Despite global influences, local culinary ___ remain strong.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "A culinary tradition is a cooking practice passed down through generations."
+      }
+    ]
+  },
+  {
+    "id": "PR029",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "People should behave politely.",
+    "rewrites": [
+      {
+        "sentence": "Understanding social ___ is essential when visiting another country.",
+        "answers": [
+          "etiquette"
+        ],
+        "explanation": "Social etiquette is the set of rules for polite behaviour."
+      },
+      {
+        "sentence": "Polite behaviour is a fundamental part of cultural ___.",
+        "answers": [
+          "heritage"
+        ],
+        "explanation": "Cultural heritage includes values and customs."
+      },
+      {
+        "sentence": "Tasting local dishes is an excellent way to appreciate a country's culinary ___.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "Culinary tradition is a cooking practice passed down."
+      }
+    ]
+  },
+  {
+    "id": "PR030",
+    "type": "paraphrase",
+    "topic": "Culture and Traditions",
+    "simple": "People express their feelings through art.",
+    "rewrites": [
+      {
+        "sentence": "Painting and sculpture are forms of ___ expression.",
+        "answers": [
+          "artistic"
+        ],
+        "explanation": "Artistic expression is a creative way of showing feelings."
+      },
+      {
+        "sentence": "Many ___ festivals celebrate local artists and performers.",
+        "answers": [
+          "traditional"
+        ],
+        "explanation": "A traditional festival is a celebration rooted in historical customs."
+      },
+      {
+        "sentence": "Preserving ___ music ensures that art remains connected to cultural roots.",
+        "answers": [
+          "folk"
+        ],
+        "explanation": "Folk music is traditional music of a particular group."
+      }
+    ]
+  },
+  {
+    "id": "PR031",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "Men and women should have equal rights.",
+    "rewrites": [
+      {
+        "sentence": "Advocates for ___ equality campaign for equal opportunities for all genders.",
+        "answers": [
+          "gender"
+        ],
+        "explanation": "Gender equality means equal rights and opportunities for all genders."
+      },
+      {
+        "sentence": "Reducing the ___ pay gap is crucial to achieving fairness.",
+        "answers": [
+          "gender"
+        ],
+        "explanation": "Gender pay gap refers to the difference in pay between men and women."
+      },
+      {
+        "sentence": "Legal reforms have helped address income ___ between men and women.",
+        "answers": [
+          "disparity"
+        ],
+        "explanation": "Income disparity is the gap between rich and poor."
+      }
+    ]
+  },
+  {
+    "id": "PR032",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "People should earn enough money.",
+    "rewrites": [
+      {
+        "sentence": "Raising the minimum wage helps families stay above the ___ line.",
+        "answers": [
+          "poverty"
+        ],
+        "explanation": "Poverty line is the minimum income needed to cover basic needs."
+      },
+      {
+        "sentence": "Reducing income ___ ensures a more equitable society.",
+        "answers": [
+          "disparity"
+        ],
+        "explanation": "Income disparity refers to the gap between rich and poor."
+      },
+      {
+        "sentence": "Improving ___ mobility allows people to move to higher income brackets.",
+        "answers": [
+          "social"
+        ],
+        "explanation": "Social mobility is the ability to move between social classes."
+      }
+    ]
+  },
+  {
+    "id": "PR033",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "Many old people live alone.",
+    "rewrites": [
+      {
+        "sentence": "The phenomenon of population ___ has led to increased demand for elder care.",
+        "answers": [
+          "ageing"
+        ],
+        "explanation": "Population ageing refers to an increase in the average age of society."
+      },
+      {
+        "sentence": "Providing affordable ___ housing ensures elderly people live comfortably.",
+        "answers": [
+          "housing"
+        ],
+        "explanation": "Affordable housing refers to homes that are not too expensive."
+      },
+      {
+        "sentence": "Access to ___ care is vital for the ageing population.",
+        "answers": [
+          "health"
+        ],
+        "explanation": "Healthcare access is the ability to obtain medical services."
+      }
+    ]
+  },
+  {
+    "id": "PR034",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "Everyone should have access to education.",
+    "rewrites": [
+      {
+        "sentence": "Reducing education ___ helps provide equal learning opportunities.",
+        "answers": [
+          "inequality"
+        ],
+        "explanation": "Education inequality refers to differences in educational opportunities."
+      },
+      {
+        "sentence": "Higher education can promote ___ mobility.",
+        "answers": [
+          "social"
+        ],
+        "explanation": "Social mobility is the ability to move between social classes."
+      },
+      {
+        "sentence": "Income ___ often determines whether someone can afford university.",
+        "answers": [
+          "disparity"
+        ],
+        "explanation": "Income disparity is the gap between rich and poor."
+      }
+    ]
+  },
+  {
+    "id": "PR035",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "Unemployment is a problem in many places.",
+    "rewrites": [
+      {
+        "sentence": "A high ___ rate can lead to social unrest and crime.",
+        "answers": [
+          "unemployment"
+        ],
+        "explanation": "Unemployment rate is the percentage of people without jobs."
+      },
+      {
+        "sentence": "Government programmes aim to improve job ___ for young people.",
+        "answers": [
+          "prospects"
+        ],
+        "explanation": "Career prospects are chances for success in your career."
+      },
+      {
+        "sentence": "Providing vocational ___ helps people develop skills to re-enter the workforce.",
+        "answers": [
+          "training"
+        ],
+        "explanation": "Vocational training provides practical skills for specific jobs."
+      }
+    ]
+  },
+  {
+    "id": "PR036",
+    "type": "paraphrase",
+    "topic": "Social Issues",
+    "simple": "Fair housing is important.",
+    "rewrites": [
+      {
+        "sentence": "Building more ___ housing can reduce homelessness.",
+        "answers": [
+          "affordable"
+        ],
+        "explanation": "Affordable housing refers to homes that are not too expensive."
+      },
+      {
+        "sentence": "Social ___ is achieved when people from all backgrounds have equal opportunities.",
+        "answers": [
+          "justice"
+        ],
+        "explanation": "Social justice means fair and equal treatment for all members of society."
+      },
+      {
+        "sentence": "Ensuring access to ___ care is part of a fair society.",
+        "answers": [
+          "health"
+        ],
+        "explanation": "Healthcare access is the ability to obtain medical services."
+      }
+    ]
+  },
+  {
+    "id": "PR037",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "You should always keep learning.",
+    "rewrites": [
+      {
+        "sentence": "Pursuing ___ learning keeps your mind sharp and skills relevant.",
+        "answers": [
+          "lifelong"
+        ],
+        "explanation": "Lifelong learning means continuing to learn throughout life."
+      },
+      {
+        "sentence": "Taking courses can lead to personal ___ and greater career success.",
+        "answers": [
+          "development"
+        ],
+        "explanation": "Personal development is improving yourself and your abilities."
+      },
+      {
+        "sentence": "Investing in higher ___ can open doors to new opportunities.",
+        "answers": [
+          "education"
+        ],
+        "explanation": "Higher education is education at college or university level."
+      }
+    ]
+  },
+  {
+    "id": "PR038",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "I want to progress in my career.",
+    "rewrites": [
+      {
+        "sentence": "Setting clear goals helps with career ___.",
+        "answers": [
+          "advancement"
+        ],
+        "explanation": "Career advancement is progress to higher positions."
+      },
+      {
+        "sentence": "Networking is important for professional ___.",
+        "answers": [
+          "growth"
+        ],
+        "explanation": "Professional growth is advancement in one's career."
+      },
+      {
+        "sentence": "Increasing your earning potential improves your ___ stability.",
+        "answers": [
+          "financial"
+        ],
+        "explanation": "Financial stability means having enough money to live without worry."
+      }
+    ]
+  },
+  {
+    "id": "PR039",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "I plan to retire comfortably.",
+    "rewrites": [
+      {
+        "sentence": "Having a solid ___ plan ensures a comfortable lifestyle after work.",
+        "answers": [
+          "retirement"
+        ],
+        "explanation": "A retirement plan is an arrangement for life after stopping work."
+      },
+      {
+        "sentence": "Saving money now helps achieve long-term ___ stability in retirement.",
+        "answers": [
+          "financial"
+        ],
+        "explanation": "Financial stability means having enough money to live without worry."
+      },
+      {
+        "sentence": "Engaging in community ___ after retirement keeps you active and connected.",
+        "answers": [
+          "service"
+        ],
+        "explanation": "Community service is voluntary work for the benefit of others."
+      }
+    ]
+  },
+  {
+    "id": "PR040",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "I want to start my own business.",
+    "rewrites": [
+      {
+        "sentence": "Launching an ___ venture requires careful planning and risk management.",
+        "answers": [
+          "entrepreneurial"
+        ],
+        "explanation": "An entrepreneurial venture is starting and running your own business."
+      },
+      {
+        "sentence": "Continuous ___ acquisition is necessary to succeed as an entrepreneur.",
+        "answers": [
+          "skill"
+        ],
+        "explanation": "Skill acquisition means learning new abilities."
+      },
+      {
+        "sentence": "A strong network supports professional ___ and provides guidance.",
+        "answers": [
+          "growth"
+        ],
+        "explanation": "Professional growth is advancement in one's career."
+      }
+    ]
+  },
+  {
+    "id": "PR041",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "I hope to help my community.",
+    "rewrites": [
+      {
+        "sentence": "Volunteering for community ___ is a rewarding way to give back.",
+        "answers": [
+          "service"
+        ],
+        "explanation": "Community service is voluntary work for the benefit of others."
+      },
+      {
+        "sentence": "Educating young people in the neighbourhood helps promote social ___.",
+        "answers": [
+          "mobility"
+        ],
+        "explanation": "Social mobility is the ability to move between social classes."
+      },
+      {
+        "sentence": "Supporting local charities contributes to social ___ and equality.",
+        "answers": [
+          "justice"
+        ],
+        "explanation": "Social justice means fair and equal treatment for all members of society."
+      }
+    ]
+  },
+  {
+    "id": "PR042",
+    "type": "paraphrase",
+    "topic": "Future Plans",
+    "simple": "I want to achieve my goals.",
+    "rewrites": [
+      {
+        "sentence": "Setting short-term objectives helps you reach a long-term ___ goal.",
+        "answers": [
+          "long-term"
+        ],
+        "explanation": "A long-term goal is an aim to be achieved over a long period."
+      },
+      {
+        "sentence": "Self-reflection is essential for personal ___.",
+        "answers": [
+          "development"
+        ],
+        "explanation": "Personal development refers to improving yourself."
+      },
+      {
+        "sentence": "Ensuring ___ stability is often part of achieving life goals.",
+        "answers": [
+          "financial"
+        ],
+        "explanation": "Financial stability means having enough money to live without worry."
+      }
+    ]
+  },
+  {
+    "id": "PR043",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "I love my family.",
+    "rewrites": [
+      {
+        "sentence": "Growing up in a ___ family gives you a strong support system.",
+        "answers": [
+          "close-knit"
+        ],
+        "explanation": "A close-knit family has strong relationships."
+      },
+      {
+        "sentence": "My ___ family gathers during festivals to celebrate together.",
+        "answers": [
+          "extended"
+        ],
+        "explanation": "Extended family includes relatives beyond parents and children."
+      },
+      {
+        "sentence": "Many people nowadays live in a ___ family consisting of parents and children.",
+        "answers": [
+          "nuclear"
+        ],
+        "explanation": "A nuclear family includes parents and their children."
+      }
+    ]
+  },
+  {
+    "id": "PR044",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "I remember my childhood.",
+    "rewrites": [
+      {
+        "sentence": "Looking back at my ___ memories makes me nostalgic.",
+        "answers": [
+          "childhood"
+        ],
+        "explanation": "Childhood memories are recollections of your early years."
+      },
+      {
+        "sentence": "My daily ___ included walking to school with my friends.",
+        "answers": [
+          "routine"
+        ],
+        "explanation": "A daily routine is a set of regular activities."
+      },
+      {
+        "sentence": "My personal ___ shaped who I am today.",
+        "answers": [
+          "background"
+        ],
+        "explanation": "Personal background is your life history and experiences."
+      }
+    ]
+  },
+  {
+    "id": "PR045",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "I have a family tradition.",
+    "rewrites": [
+      {
+        "sentence": "Our family ___ includes having dinner together every Sunday.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "A family tradition is a custom passed down in a family."
+      },
+      {
+        "sentence": "Celebrating holidays strengthens our ___ family bond.",
+        "answers": [
+          "close-knit"
+        ],
+        "explanation": "Close-knit families have strong relationships."
+      },
+      {
+        "sentence": "Inviting extended ___ to celebrations is important to us.",
+        "answers": [
+          "family"
+        ],
+        "explanation": "Extended family includes relatives beyond immediate family."
+      }
+    ]
+  },
+  {
+    "id": "PR046",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "My parents are my role models.",
+    "rewrites": [
+      {
+        "sentence": "My mother has always been a ___ model for her kindness and resilience.",
+        "answers": [
+          "role"
+        ],
+        "explanation": "A role model is someone you admire and try to imitate."
+      },
+      {
+        "sentence": "My father shaped my personal ___ and taught me to work hard.",
+        "answers": [
+          "background"
+        ],
+        "explanation": "Personal background is your life history and experiences."
+      },
+      {
+        "sentence": "I aspire to build a ___ family like theirs.",
+        "answers": [
+          "close-knit"
+        ],
+        "explanation": "A close-knit family has strong relationships."
+      }
+    ]
+  },
+  {
+    "id": "PR047",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "I like my hometown.",
+    "rewrites": [
+      {
+        "sentence": "I take great ___ pride in the place where I grew up.",
+        "answers": [
+          "hometown"
+        ],
+        "explanation": "Hometown pride is pride in the place where you grew up."
+      },
+      {
+        "sentence": "Many of my childhood ___ are tied to my hometown.",
+        "answers": [
+          "memories"
+        ],
+        "explanation": "Childhood memories are recollections of early years."
+      },
+      {
+        "sentence": "Our local ___ festival brings the community together every year.",
+        "answers": [
+          "traditional"
+        ],
+        "explanation": "A traditional festival is a celebration rooted in historical customs."
+      }
+    ]
+  },
+  {
+    "id": "PR048",
+    "type": "paraphrase",
+    "topic": "Personal Information",
+    "simple": "I have a daily routine.",
+    "rewrites": [
+      {
+        "sentence": "Starting my ___ routine with exercise helps energise my day.",
+        "answers": [
+          "daily"
+        ],
+        "explanation": "A daily routine is a set of regular activities."
+      },
+      {
+        "sentence": "Cooking dinner has become a beloved family ___.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "A family tradition is a custom passed down in a family."
+      },
+      {
+        "sentence": "My personal ___ includes reading before bed.",
+        "answers": [
+          "routine"
+        ],
+        "explanation": "A routine is a set of regular activities."
+      }
+    ]
+  },
+  {
+    "id": "PR049",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "My hobbies are creative.",
+    "rewrites": [
+      {
+        "sentence": "Drawing is a ___ hobby that allows me to express my imagination.",
+        "answers": [
+          "creative"
+        ],
+        "explanation": "A creative hobby involves imagination and originality."
+      },
+      {
+        "sentence": "Playing a ___ instrument like the piano relaxes me.",
+        "answers": [
+          "musical"
+        ],
+        "explanation": "A musical instrument is a device used to produce music."
+      },
+      {
+        "sentence": "Hiking gives me an adrenaline ___ and a sense of freedom.",
+        "answers": [
+          "rush"
+        ],
+        "explanation": "An adrenaline rush is a feeling of excitement and energy."
+      }
+    ]
+  },
+  {
+    "id": "PR050",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "I like to stay fit.",
+    "rewrites": [
+      {
+        "sentence": "Maintaining a regular ___ routine keeps me healthy.",
+        "answers": [
+          "fitness"
+        ],
+        "explanation": "A fitness routine is a regular exercise plan."
+      },
+      {
+        "sentence": "Outdoor ___ like rock climbing keep me active.",
+        "answers": [
+          "adventures",
+          "adventure"
+        ],
+        "explanation": "An outdoor adventure is an exciting activity done outside."
+      },
+      {
+        "sentence": "Joining a gym is a great ___ activity that can also be social.",
+        "answers": [
+          "leisure"
+        ],
+        "explanation": "A leisure activity is something you do for fun."
+      }
+    ]
+  },
+  {
+    "id": "PR051",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "I like trying new recipes.",
+    "rewrites": [
+      {
+        "sentence": "Experimenting in the kitchen fuels my ___ passion.",
+        "answers": [
+          "cooking"
+        ],
+        "explanation": "Cooking passion refers to a strong interest in preparing food."
+      },
+      {
+        "sentence": "Preparing elaborate meals can be a time-___ hobby.",
+        "answers": [
+          "consuming"
+        ],
+        "explanation": "A time-consuming hobby takes a lot of time."
+      },
+      {
+        "sentence": "I like to cook traditional dishes as part of our family ___.",
+        "answers": [
+          "tradition"
+        ],
+        "explanation": "A family tradition is a custom passed down in a family."
+      }
+    ]
+  },
+  {
+    "id": "PR052",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "I often go hiking.",
+    "rewrites": [
+      {
+        "sentence": "Hiking is an exciting ___ adventure that connects me with nature.",
+        "answers": [
+          "outdoor"
+        ],
+        "explanation": "An outdoor adventure is an exciting activity done outside."
+      },
+      {
+        "sentence": "It also counts as a ___ routine that keeps me in shape.",
+        "answers": [
+          "fitness"
+        ],
+        "explanation": "A fitness routine is a regular exercise plan."
+      },
+      {
+        "sentence": "Spending time outdoors is a refreshing ___ activity.",
+        "answers": [
+          "leisure"
+        ],
+        "explanation": "A leisure activity is something you do for fun."
+      }
+    ]
+  },
+  {
+    "id": "PR053",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "I play an instrument.",
+    "rewrites": [
+      {
+        "sentence": "Learning a ___ instrument requires dedication and practice.",
+        "answers": [
+          "musical"
+        ],
+        "explanation": "A musical instrument is a device used to produce music."
+      },
+      {
+        "sentence": "Playing the guitar is an ___ pursuit that boosts my creativity.",
+        "answers": [
+          "artistic"
+        ],
+        "explanation": "An artistic pursuit is a creative activity like painting or music."
+      },
+      {
+        "sentence": "Performing for my ___ family during holidays is a tradition I love.",
+        "answers": [
+          "extended"
+        ],
+        "explanation": "Extended family includes relatives beyond parents and children."
+      }
+    ]
+  },
+  {
+    "id": "PR054",
+    "type": "paraphrase",
+    "topic": "Hobbies and Interests",
+    "simple": "Photography is my passion.",
+    "rewrites": [
+      {
+        "sentence": "Taking pictures is a creative ___ that documents life.",
+        "answers": [
+          "hobby"
+        ],
+        "explanation": "A hobby is an activity you do for fun."
+      },
+      {
+        "sentence": "Editing high-resolution images can be a time-___ process.",
+        "answers": [
+          "consuming"
+        ],
+        "explanation": "Time-consuming means taking a lot of time."
+      },
+      {
+        "sentence": "Sharing my photos with my ___ family makes me happy.",
+        "answers": [
+          "close-knit"
+        ],
+        "explanation": "A close-knit family has strong relationships."
+      }
+    ]
+  },
+  {
+    "id": "PR055",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "Computers are widely used.",
+    "rewrites": [
+      {
+        "sentence": "High-speed ___ is necessary for streaming and downloading content.",
+        "answers": [
+          "internet"
+        ],
+        "explanation": "High-speed internet refers to fast connection speeds."
+      },
+      {
+        "sentence": "Installing regular software ___ ensures your computer runs smoothly.",
+        "answers": [
+          "updates"
+        ],
+        "explanation": "Software updates improve program performance."
+      },
+      {
+        "sentence": "A user-friendly ___ helps people interact with devices easily.",
+        "answers": [
+          "interface"
+        ],
+        "explanation": "A user-friendly interface is easy to use."
+      }
+    ]
+  },
+  {
+    "id": "PR056",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "Smartphones have changed communication.",
+    "rewrites": [
+      {
+        "sentence": "Many individuals are almost ___ to their smartphones, using them constantly.",
+        "answers": [
+          "addicted"
+        ],
+        "explanation": "Smartphone addiction refers to excessive dependence on mobile devices."
+      },
+      {
+        "sentence": "Wireless ___ allows users to stay connected on the go.",
+        "answers": [
+          "connectivity"
+        ],
+        "explanation": "Wireless connectivity allows internet access without cables."
+      },
+      {
+        "sentence": "Spending too much time online can lead to social media ___.",
+        "answers": [
+          "addiction"
+        ],
+        "explanation": "Social media addiction refers to compulsive use of social networks."
+      }
+    ]
+  },
+  {
+    "id": "PR057",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "Virtual reality is popular.",
+    "rewrites": [
+      {
+        "sentence": "Experiencing ___ reality can transport you to different worlds.",
+        "answers": [
+          "virtual"
+        ],
+        "explanation": "Virtual reality is a computer-generated simulation."
+      },
+      {
+        "sentence": "Advances in ___ technology have made VR more accessible.",
+        "answers": [
+          "cutting-edge"
+        ],
+        "explanation": "Cutting-edge technology refers to the most advanced innovations."
+      },
+      {
+        "sentence": "Machine ___ helps create more realistic VR environments.",
+        "answers": [
+          "learning"
+        ],
+        "explanation": "Machine learning improves through experience and data."
+      }
+    ]
+  },
+  {
+    "id": "PR058",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "Artificial intelligence is developing.",
+    "rewrites": [
+      {
+        "sentence": "Artificial ___ is transforming industries from healthcare to finance.",
+        "answers": [
+          "intelligence"
+        ],
+        "explanation": "Artificial intelligence performs tasks requiring human-like intelligence."
+      },
+      {
+        "sentence": "Machine ___ algorithms improve themselves with more data.",
+        "answers": [
+          "learning"
+        ],
+        "explanation": "Machine learning systems improve through experience."
+      },
+      {
+        "sentence": "Companies invest in research and ___ to develop intelligent systems.",
+        "answers": [
+          "development"
+        ],
+        "explanation": "Research and development is the process of creating new technology."
+      }
+    ]
+  },
+  {
+    "id": "PR059",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "The internet is important.",
+    "rewrites": [
+      {
+        "sentence": "The ___ divide refers to unequal access to technology.",
+        "answers": [
+          "digital"
+        ],
+        "explanation": "Digital divide is the gap between those with and without technology access."
+      },
+      {
+        "sentence": "Online ___ provide services such as shopping and learning.",
+        "answers": [
+          "platforms"
+        ],
+        "explanation": "Online platforms are websites or apps for specific activities."
+      },
+      {
+        "sentence": "People rely on video ___ for remote work and study.",
+        "answers": [
+          "conferencing"
+        ],
+        "explanation": "Video conferencing refers to online meetings with audio and visual connections."
+      }
+    ]
+  },
+  {
+    "id": "PR060",
+    "type": "paraphrase",
+    "topic": "Technology",
+    "simple": "Technology changes quickly.",
+    "rewrites": [
+      {
+        "sentence": "Keeping up with technological ___ is essential in many professions.",
+        "answers": [
+          "advancements"
+        ],
+        "explanation": "Technological advancement refers to progress in developing new innovations."
+      },
+      {
+        "sentence": "The process of digital ___ has transformed traditional industries.",
+        "answers": [
+          "transformation"
+        ],
+        "explanation": "Digital transformation is the change from traditional to digital methods."
+      },
+      {
+        "sentence": "Predictive ___ uses data to forecast consumer behaviour.",
+        "answers": [
+          "analytics"
+        ],
+        "explanation": "Predictive analytics uses data to predict future events."
+      }
+    ]
+  }
+]
